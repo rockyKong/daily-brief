@@ -526,7 +526,7 @@ sources:
 
   - name: meituan-tech
     type: rss
-    enabled: false # 该 feed 不提供逐条发布时间，会在每期邮件产生无法修复的健康告警
+    # 暂不加入 cn-tech.sources：该 feed 不提供逐条发布时间，会产生无法在源配置中关闭的健康告警。
     weight: 1.2
     params: { url: https://tech.meituan.com/feed/ }
 
@@ -977,19 +977,7 @@ sections:
 
   - id: cn-tech
     title: 中文技术
-    sources:
-      [
-        solidot,
-        oschina,
-        infoq-cn,
-        ruanyifeng,
-        v2ex,
-        meituan-tech,
-        zhangxinxu,
-        juejin,
-        36kr-ai,
-        sspai,
-      ]
+    sources: [solidot, oschina, infoq-cn, ruanyifeng, v2ex, zhangxinxu, juejin, 36kr-ai, sspai]
     # 试运行 36kr-ai 期间放到 5，好让新源有机会露面被评估；试完不留就调回 4。
     limit: 5
     minPerSource: 1
@@ -1133,8 +1121,8 @@ dedupe:
 # 只在 Actions 运行页多一行「未配置密钥」。所以这里可以先开着，等哪天把
 # LLM_API_KEY 加进仓库 secrets，它自己就开始工作了。
 #
-# 为控制全量标题翻译的耗时和 token，当前关闭 fetchFullText，只把 RSS 摘要送给模型。
-# 抓不到或未抓正文时都退回 excerpt，早报照常生成。
+# 默认关闭 fetchFullText；只对 RSS 摘要为空或只有导航文字的少数源单独开启正文抓取。
+# 抓不到正文时自动退回 excerpt，早报照常生成。
 llm:
   enabled: true
 
@@ -1204,9 +1192,11 @@ llm:
     security: { summarize: true, style: oneline } # 安全公告本身就是结构化的，抓正文没意义
 
   sources:
-    lobsters: { summarize: true, fetchFullText: false } # excerpt 只有一个 "Comments"
-    hn-front: { summarize: true, fetchFullText: false } # excerpt 是 points / comments
-    infoq-cn: { summarize: true, fetchFullText: false } # excerpt 是「点击查看原文」
+    # 这些源的 RSS 摘要为空或只有导航文字；只对它们尝试抓正文，抓取失败会自动回退。
+    lobsters: { summarize: true, fetchFullText: true }
+    hn-front: { summarize: true, fetchFullText: false } # excerpt 是 points / comments，讨论页正文噪声较大
+    infoq-cn: { summarize: true, fetchFullText: true }
+    36kr-ai: { summarize: true, fetchFullText: true }
     gh-trending: { summarize: true, fetchFullText: false } # 仓库名保留原文，描述仍需翻译成中文
     cisa-advisories: { summarize: false } # 结构化公告，改写只会丢掉编号和版本范围
 

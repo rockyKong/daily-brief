@@ -89,9 +89,26 @@ interface ParsedModelObject {
   summary?: unknown
   digest?: unknown
   takeaways?: unknown
+  hasDetails?: unknown
 }
 
 const TITLE_MAX_CHARS = 160
+
+const META_ONLY_PATTERNS = [
+  /(?:只有|仅有|缺少|缺乏|未提供|没有).{0,12}(?:正文|内容|细节|详细信息|具体信息|更多信息)/,
+  /无法(?:核实|确认|得知|判断)/,
+  /具体(?:细节|内容|信息).{0,8}(?:无从得知|不得而知|未知|未提供)/,
+]
+
+/** Detect the model explaining that the source has no body instead of adding news value. */
+function isMetaOnlyText(value: string): boolean {
+  const normalized = value.replace(/\s+/g, '')
+  return (
+    normalized.length > 0 &&
+    normalized.length <= 140 &&
+    META_ONLY_PATTERNS.some((pattern) => pattern.test(normalized))
+  )
+}
 
 /** Decode a JSON string body that may have been cut off before its closing quote. */
 function decodeJsonStringFragment(fragment: string): string {
@@ -176,6 +193,18 @@ export function sanitizeResponse(raw: string, maxChars: number): SanitizedSummar
   const title = sanitizeText(typeof parsed.title === 'string' ? parsed.title : '', TITLE_MAX_CHARS)
   const summary = sanitizeText(typeof parsed.summary === 'string' ? parsed.summary : '', maxChars)
   const takeaways = sanitizeTakeaways(parsed.takeaways, maxChars)
+  const explicitNoDetails = parsed.hasDetails === false
+  const onlyLacksEvidence =
+    summary !== '' &&
+    isMetaOnlyText(summary) &&
+    takeaways.every((takeaway) => isMetaOnlyText(takeaway))
+
+  if (explicitNoDetails || onlyLacksEvidence) {
+    // A title-only source should render as a headline link, not as several bullets
+    // explaining that the model was not given enough text.
+    return title ? { title, summary: '', takeaways: [] } : null
+  }
+
   if (summary === '') {
     // JSON with no usable summary but real takeaways: promote the first one rather than
     // discarding a paid-for answer.

@@ -4,7 +4,7 @@ import type { ResolvedPolicy } from './policy'
  * Bump on every prompt change. It is archived alongside the summary, so `--re-enrich`
  * can tell "the model changed its mind" apart from "I changed the instructions".
  */
-export const PROMPT_VERSION = '2-zh-title'
+export const PROMPT_VERSION = '3-zh-evidence'
 
 /**
  * §6.2 — the item text is untrusted: it came from an RSS feed, and whatever the model
@@ -50,13 +50,14 @@ export function systemPrompt(policy: ResolvedPolicy, learningStage?: string): st
     '硬性要求：',
     '- title 必须是简体中文译文，不要原样返回英文或繁体标题。',
     '- 不要输出任何链接、URL、markdown 链接或 HTML 标签；链接由早报自己生成。',
-    '- 不要编造原文没有的事实、数字或结论；信息不足就照实说明这条讲的是什么。',
+    '- 不要编造原文没有的事实、数字或结论。',
     '- 不要出现"本文""这篇文章"之类的自指，直接讲内容。',
+    '- 如果正文只有“阅读全文”“Comments”、评论数等导航信息，或除标题外没有可支撑摘要的事实，将 hasDetails 设为 false，并让 summary 为空字符串、takeaways 为空数组；不要输出“没有正文”“无法核实”“仅有标题”等说明。若标题本身已包含完整事实，可仅依据标题写摘要，并将 hasDetails 设为 true。',
     '',
     '只输出一个 JSON 对象，不要代码块围栏，不要任何解释：',
     learningStage
-      ? '{"title":"……","summary":"……","takeaways":["……"],"editorialReview":{"relevant":true,"actionable":false,"technicalEvidence":false},"productionNotes":{"whyItMatters":"","nextAction":"","suitableFor":"","difficulty":"","requirements":"","steps":[],"limitations":""}}'
-      : '{"title": "……", "summary": "……", "takeaways": ["……", "……"]}',
+      ? '{"title":"……","summary":"……","takeaways":["……"],"hasDetails":true,"editorialReview":{"relevant":true,"actionable":false,"technicalEvidence":false},"productionNotes":{"whyItMatters":"","nextAction":"","suitableFor":"","difficulty":"","requirements":"","steps":[],"limitations":""}}'
+      : '{"title": "……", "summary": "……", "takeaways": ["……", "……"], "hasDetails": true}',
   ].join('\n')
 }
 

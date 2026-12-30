@@ -105,6 +105,21 @@ describe('enrichSections — the happy path', () => {
     expect(after.url).toBe(before[0]!.items[0]!.url)
   })
 
+  it('keeps a translated title without inventing a body for title-only sources', async () => {
+    const titleOnly = answering(
+      '{"title":"中文标题","summary":"","takeaways":[],"hasDetails":false}',
+    )
+    const result = await enrichSections(
+      sections(item({ title: 'Original Title', excerpt: '' })),
+      llm(),
+      ctx(titleOnly),
+    )
+    const after = result.sections[0]!.items[0]!
+    expect(after.title).toBe('中文标题')
+    expect(after.summary).toBe('')
+    expect(after.takeaways).toBeUndefined()
+  })
+
   it('records where the summary came from', async () => {
     const result = await enrichSections(sections(item({})), llm(), ctx(GOOD))
     expect(result.sections[0]!.items[0]!.summaryMeta).toEqual({

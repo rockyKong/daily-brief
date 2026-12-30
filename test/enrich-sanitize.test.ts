@@ -174,8 +174,21 @@ describe('sanitizeResponse — the whole-answer path', () => {
       '{"title":"亚历山大·王言论上热搜","summary":"该条目只有标题，没有正文细节","takeaways":["话题称他批评'
     const clean = sanitizeResponse(raw, 180)!
     expect(clean.title).toBe('亚历山大·王言论上热搜')
-    expect(clean.summary).toBe('该条目只有标题，没有正文细节')
-    expect(clean.summary).not.toContain('{"')
-    expect(clean.summary).not.toContain('"takeaways"')
+    expect(clean.summary).toBe('')
+    expect(clean.takeaways).toEqual([])
+  })
+
+  it('keeps only the title when the model reports that no details exist', () => {
+    const raw = JSON.stringify({
+      title: '某社区讨论帖',
+      summary: '该条目只有标题，没有正文。',
+      takeaways: ['无法核实具体内容'],
+      hasDetails: false,
+    })
+    expect(sanitizeResponse(raw, 180)).toEqual({
+      title: '某社区讨论帖',
+      summary: '',
+      takeaways: [],
+    })
   })
 })
