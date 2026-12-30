@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-30",
+  "slot": "news-pm",
+  "scheduleId": "news-pm",
+  "generatedAt": "2026-12-30T13:33:20.754Z",
+  "configHash": "e46c1aa41f44",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 13,
+  "itemCount": 5,
+  "items": [
+    {
+      "id": "af129f99f54b090f",
+      "title": "特朗普下令空袭古巴：古巴民众如何看待美国的军事行动？",
+      "url": "https://www.bbc.com/zhongwen/articles/cw077z4n8kgvo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-30T09:42:54.000Z",
+      "excerpt": "美國週一（28日）對古巴發動空襲，最新衛星影像顯示，首都哈瓦那港內的造船廠受損。",
+      "section": "news",
+      "rankScore": 0.698187,
+      "summary": "美国周一（28日）对古巴发动空袭，最新卫星影像显示，首都哈瓦那港内的造船厂受损。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "556f14e101d08a3d",
+      "title": "俄罗斯导弹在停火前数小时袭击基辅及乌克兰多座城市",
+      "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-30T13:02:18.000Z",
+      "author": "Kim Barker and Oleksandra Mykolyshyn",
+      "excerpt": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
+      "section": "news",
+      "rankScore": 0.547263,
+      "summary": "乌克兰至少九个地区报告大面积停电，俄罗斯试图通过切断供暖和电力来击垮城市。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "38123ac17730398e",
+      "title": "习近平党内清洗给中国带来日益严重的风险",
+      "url": "https://cn.nytimes.com/opinion/20261230/china-purges-xi-jinping/?utm_source=RSS",
+      "source": "nyt-cn",
+      "publishedAt": "2026-12-30T04:02:45.000Z",
+      "author": "JULIAN GEWIRTZ",
+      "excerpt": "清洗行动扼杀了基层官员的独立思考和主动性。习近平所灌输的恐惧文化也使潜在的继任者难以建立在他卸任后有效执政所需的地位和人脉。 Maxim Shemetov/Reuters",
+      "section": "news",
+      "rankScore": 0.448125
+    },
+    {
+      "id": "b7a68b6dcc910784",
+      "title": "“鸿茅药酒事件”当事人谭秦东遗体已火化",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yQjRfU0lWV05KcGRYWFhNem54TzkxUG9qaDZRNjdBNHZpRkJ0cnRyRE91LV9YZTN2Zm43S1VCalpiWDFOMnlmOER5aXA0ejltQWNRbGpKeXYzdGJ2elFZaw?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-30T11:57:51.000Z",
+      "excerpt": "“鸿茅药酒事件”当事人谭秦东遗体已火化 ThePaper.cn 北京感恩公益基金会拟向谭秦东家属捐款69.5万元 ThePaper.cn 下架，上架，又下架，鸿茅药酒搞什么呢？ 凤凰网 谭秦东因心脏骤停离世，曾因质疑鸿茅药酒文章被跨省抓捕羁押98天 虎嗅网 谭秦东妻子未收转账 直播收入成家庭经济支柱 中华网",
+      "section": "cn-news",
+      "rankScore": 0.520822,
+      "summary": "鸿茅药酒事件当事人谭秦东遗体已火化，相关报道提及其因心脏骤停离世，曾因质疑鸿茅药酒被跨省抓捕羁押98天。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "51d51577378e1fac",
+      "title": "国产刻蚀设备再提速：中微公司Nanova ICP设备累计出货突破2000台",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxbnp3V1o0NDhiUW8wYXhXc2lHVDhwRWZaVVZwV0R0UU5SSURBbWNCMEQ3WlNfelc4YmRaQlFXeDBJbnpMU3UzVHZKZkJ4ekw4UXdVZWFqLWI?oc=5",
+      "source": "gn-science-zh",
+      "publishedAt": "2026-12-30T07:06:00.000Z",
+      "excerpt": "国产刻蚀再提速！中微公司Nanova ICP设备出货突破2000台 驱动之家",
+      "section": "cn-life",
+      "rankScore": 0.250681,
+      "summary": "中微公司宣布，其Nanova ICP刻蚀设备累计出货量突破2000台，反映国产刻蚀设备放量进展。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    }
+  ],
+  "warnings": [
+    "llm: 1 item(s) fell back to the source excerpt — LlmError: endpoint returned no message content (finish_reason=content_filter)",
+    "llm digest: no 导读 this issue — LlmError: endpoint returned no message content (finish_reason=content_filter)"
+  ]
+}
