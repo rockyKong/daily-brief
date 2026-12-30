@@ -79,21 +79,26 @@ export function sanitizeTakeaways(input: unknown, maxChars: number): string[] {
 }
 
 export interface SanitizedSummary {
+  title?: string
   summary: string
   takeaways: string[]
 }
+
+const TITLE_MAX_CHARS = 160
 
 /**
  * Models answer with JSON, with JSON inside a code fence, or with prose that happens to
  * contain JSON. Accept all three; a summary is worth one lenient parse, and anything that
  * still does not parse degrades to the excerpt rather than failing the run.
  */
-export function parseModelJson(raw: string): { summary?: unknown; takeaways?: unknown } | null {
+export function parseModelJson(
+  raw: string,
+): { title?: unknown; summary?: unknown; takeaways?: unknown } | null {
   const attempt = (text: string) => {
     try {
       const parsed: unknown = JSON.parse(text)
       return parsed && typeof parsed === 'object' && !Array.isArray(parsed)
-        ? (parsed as { summary?: unknown; takeaways?: unknown })
+        ? (parsed as { title?: unknown; summary?: unknown; takeaways?: unknown })
         : null
     } catch {
       return null
@@ -119,15 +124,20 @@ export function sanitizeResponse(raw: string, maxChars: number): SanitizedSummar
     const summary = sanitizeText(raw, maxChars)
     return summary === '' ? null : { summary, takeaways: [] }
   }
+  const title = sanitizeText(typeof parsed.title === 'string' ? parsed.title : '', TITLE_MAX_CHARS)
   const summary = sanitizeText(typeof parsed.summary === 'string' ? parsed.summary : '', maxChars)
   const takeaways = sanitizeTakeaways(parsed.takeaways, maxChars)
   if (summary === '') {
     // JSON with no usable summary but real takeaways: promote the first one rather than
     // discarding a paid-for answer.
     if (takeaways.length === 0) return null
-    return { summary: takeaways[0]!, takeaways: takeaways.slice(1) }
+    return {
+      ...(title ? { title } : {}),
+      summary: takeaways[0]!,
+      takeaways: takeaways.slice(1),
+    }
   }
-  return { summary, takeaways }
+  return { ...(title ? { title } : {}), summary, takeaways }
 }
 
 /**

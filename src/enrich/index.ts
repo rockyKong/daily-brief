@@ -159,6 +159,7 @@ async function summarizeOne(
   learningStage?: string,
 ): Promise<{
   id: string
+  title?: string
   summary: string
   takeaways: string[]
   meta: SummaryMeta
@@ -181,6 +182,7 @@ async function summarizeOne(
     return {
       ...(learningStage ? { rejected: rejectsDramaReview(result.content, task.sectionId) } : {}),
       id: task.item.id,
+      ...(clean.title ? { title: clean.title } : {}),
       summary: clean.summary,
       takeaways: clean.takeaways,
       ...(learningStage
@@ -219,6 +221,7 @@ function applySummaries(
   summaries: Map<
     string,
     {
+      title?: string
       summary: string
       takeaways: string[]
       meta: SummaryMeta
@@ -234,6 +237,7 @@ function applySummaries(
       if (!found) return item
       return {
         ...item,
+        ...(found.title ? { title: found.title } : {}),
         summary: found.summary,
         ...(found.takeaways.length > 0 ? { takeaways: found.takeaways } : {}),
         summaryMeta: found.meta,
@@ -405,6 +409,7 @@ export async function enrichSections(
   const summaries = new Map<
     string,
     {
+      title?: string
       summary: string
       takeaways: string[]
       meta: SummaryMeta
@@ -442,6 +447,7 @@ export async function enrichSections(
     if (result) {
       if (result.rejected) rejected.add(result.id)
       summaries.set(result.id, {
+        ...(result.title ? { title: result.title } : {}),
         summary: result.summary,
         takeaways: result.takeaways,
         meta: result.meta,

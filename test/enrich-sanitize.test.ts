@@ -123,6 +123,15 @@ describe('sanitizeResponse — the whole-answer path', () => {
     })
   })
 
+  it('cleans a translated title', () => {
+    const raw = '{"title":"  中文标题 https://example.com/x  ","summary":"摘要"}'
+    expect(sanitizeResponse(raw, 180)).toEqual({
+      title: '中文标题',
+      summary: '摘要',
+      takeaways: [],
+    })
+  })
+
   it('uses prose as the summary rather than throwing a usable answer away', () => {
     expect(sanitizeResponse('这条讲的是新版编译器。', 180)).toEqual({
       summary: '这条讲的是新版编译器。',

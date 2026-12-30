@@ -92,6 +92,19 @@ describe('enrichSections — the happy path', () => {
     expect(result.stats).toMatchObject({ status: 'ran', succeeded: 1, failed: 0, attempts: 1 })
   })
 
+  it('applies a translated title while preserving the original URL and excerpt', async () => {
+    const translated = answering('{"title":"中文标题","summary":"中文摘要","takeaways":[]}')
+    const before = sections(
+      item({ id: 'a', title: 'Original English Title', excerpt: 'Original text.' }),
+    )
+    const result = await enrichSections(before, llm(), ctx(translated))
+    const after = result.sections[0]!.items[0]!
+    expect(after.title).toBe('中文标题')
+    expect(after.summary).toBe('中文摘要')
+    expect(after.excerpt).toBe('Original text.')
+    expect(after.url).toBe(before[0]!.items[0]!.url)
+  })
+
   it('records where the summary came from', async () => {
     const result = await enrichSections(sections(item({})), llm(), ctx(GOOD))
     expect(result.sections[0]!.items[0]!.summaryMeta).toEqual({

@@ -1131,9 +1131,8 @@ dedupe:
 # 只在 Actions 运行页多一行「未配置密钥」。所以这里可以先开着，等哪天把
 # LLM_API_KEY 加进仓库 secrets，它自己就开始工作了。
 #
-# ★ 当前是 M2：打开 fetchFullText 的栏目/源会真的去把原文抓回来喂给模型，
-#   这才是「读完就懂、不用点链接」的那一步（文档 §0.2 / 决策 7）。抓不到就退回
-#   excerpt，早报照常出，只在运行页和 warnings 里留一行。
+# 为控制全量标题翻译的耗时和 token，当前关闭 fetchFullText，只把 RSS 摘要送给模型。
+# 抓不到或未抓正文时都退回 excerpt，早报照常生成。
 llm:
   enabled: true
 
@@ -1145,7 +1144,7 @@ llm:
     model: deepseek-v4-flash # LLM_MODEL 可覆盖
     apiKeyRef: LLM_API_KEY # 写的是 secret 的「名字」，与 recipients.secretRef 同一约定
     temperature: 0 # 同样的输入永远给同样的输出，便于 --re-enrich 比对
-    maxOutputTokens: 300
+    maxOutputTokens: 500
     timeoutMs: 30000
     concurrency: 4 # LLM_CONCURRENCY 可覆盖；限流是密钥的属性，不是代码的属性
     retries: 2 # 只对 429 / 5xx / 超时重试；401 之类重试三遍只是白等
@@ -1162,18 +1161,13 @@ llm:
     # 前四个 provider 自己管，stream 会让 llm.ts 把 SSE 当成「非 JSON 响应」整期退回 excerpt。
     extraBody: {}
 
-  # 硬闸。section.limit 相加（技术早晚报 17、要闻期 30）已经是结构性上限，
-  # 这里是配置写错时兜底的第二道，两者取小。
+  # 硬闸。section.limit 相加已经是结构性上限，这里是配置写错时兜底的第二道，两者取小。
   budget:
-    # 12 → 24：额度按栏目顺序发放，早报里 tech(3) + ai(3) + cn-tech(3) + security(2) = 11，
-    # 12 这个值等于把排在后面的栏目饿死。不会涨钱：实际用量仍被 when.topPerSection: 3
-    # 卡在「栏目数 × 3」（技术早晚报 12 条、要闻期 9 条），24 只是不再提前截断。
-    maxItemsPerRun: 24
-    maxInputCharsPerItem: 6000 # 正文按这个字符数截断；一篇技术文的前 6000 字足够摘要
-    # 开了 fetchFullText 的条目按 maxInputCharsPerItem 「预订」额度（抓之前还不知道
-    # 正文多长），所以这个数至少要 >= maxItemsPerRun × maxInputCharsPerItem = 72000，
-    # 否则条数还没到 12，字符闸就先把后面的条目挡掉了 —— 运行页的「字符闸 N 条」会报出来。
-    maxTotalInputChars: 80000
+    # 标题翻译覆盖所有入选条目；80 是单次运行的保护性上限，实际条数仍由各 section.limit 决定。
+    maxItemsPerRun: 80
+    maxInputCharsPerItem: 1200 # 标题翻译和一句话摘要不需要整篇正文；只用 RSS 摘要以控制成本
+    # 80 × 1200 的理论上限为 96000，总输入预算留到 120000。
+    maxTotalInputChars: 120000
 
   # 抓正文。超时与抓 feed 分开（文档 §8 第 8 行）：feed 一秒就回，
   # 带同意弹窗的新闻站不会，一个慢页面不该占掉模型的时间预算。
@@ -1193,38 +1187,38 @@ llm:
 
   # 最具体的胜出：source > section > defaults。
   sections:
-    tech: { summarize: true, fetchFullText: true }
-    ai: { summarize: true, fetchFullText: true, maxChars: 220 }
+    tech: { summarize: true, fetchFullText: false }
+    ai: { summarize: true, fetchFullText: false, maxChars: 220 }
     news: { summarize: true, style: oneline, maxChars: 120 } # 要闻只要一句话，不值得抓正文
     # 两个中文要闻栏同样只要一句话。注意：LLM_API_KEY 没配的时候这三行全都不生效，
     # 国际栏进邮件就是原样英文 excerpt —— 这正是 sources 里中文源被压在英文源之上的原因。
     cn-news: { summarize: true, style: oneline, maxChars: 120 }
     cn-life: { summarize: true, style: oneline, maxChars: 120 }
-    # 中文栏 M2 才打开：只喂 excerpt 的改写对中文源等于换个说法，抓正文才有信息量。
-    drama-news: { summarize: true, fetchFullText: true, maxChars: 300 }
-    drama-tutorials: { summarize: true, fetchFullText: true, maxChars: 500 }
-    drama-tools: { summarize: true, fetchFullText: true, maxChars: 400 }
-    cn-tech: { summarize: true, fetchFullText: true }
+    # 所有栏目都生成标题译文和一句话摘要；当前统一使用 RSS 摘要，不抓全文。
+    drama-news: { summarize: true, fetchFullText: false, maxChars: 300 }
+    drama-tutorials: { summarize: true, fetchFullText: false, maxChars: 500 }
+    drama-tools: { summarize: true, fetchFullText: false, maxChars: 400 }
+    cn-tech: { summarize: true, fetchFullText: false }
     security: { summarize: true, style: oneline } # 安全公告本身就是结构化的，抓正文没意义
 
   sources:
-    lobsters: { summarize: true, fetchFullText: true } # excerpt 只有一个 "Comments"
-    hn-front: { summarize: true, fetchFullText: true } # excerpt 是 points / comments
-    infoq-cn: { summarize: true, fetchFullText: true } # excerpt 是「点击查看原文」
+    lobsters: { summarize: true, fetchFullText: false } # excerpt 只有一个 "Comments"
+    hn-front: { summarize: true, fetchFullText: false } # excerpt 是 points / comments
+    infoq-cn: { summarize: true, fetchFullText: false } # excerpt 是「点击查看原文」
     gh-trending: { summarize: false } # repo description 已经是一句话摘要
     cisa-advisories: { summarize: false } # 结构化公告，改写只会丢掉编号和版本范围
 
   # 质量闸，与上面的开关正交：开关回答「这类内容值不值得花钱」，
   # 这里回答「这一条的原始摘要是不是已经够用了」。
   when:
-    excerptShorterThan: 80 # 源摘要够长 -> 不调用
+    excerptShorterThan: 0 # 0 = 不因源摘要较长而跳过；标题仍需翻译成简体中文
     excerptMatches: # 已知的垃圾 excerpt 指纹（stripPatterns 清完通常会变成空串，空串一律放行）
       - '^Comments$'
       - '点击查看原文'
       - '阅读全文'
       - 'appeared first on'
       - '^Read more'
-    topPerSection: 3 # 每栏只给前 3 条上模型，尾部保留源摘要
+    topPerSection: 0 # 0 = 不按栏限制模型处理条数，所有入选条目都翻译和摘要
     # titleLanguageNot: zh
     # ↑ 故意不开。它与上面的 sections 开关是「与」的关系，一旦设成 zh，
     #   将来给 cn-tech 打开 summarize 会被它静默抵消，查起来很费劲。
