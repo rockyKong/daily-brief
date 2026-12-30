@@ -2,185 +2,290 @@
   "date": "2026-12-30",
   "slot": "morning",
   "scheduleId": "morning",
-  "generatedAt": "2026-12-30T02:38:15.581Z",
-  "configHash": "524e398ebaad",
+  "generatedAt": "2026-12-30T12:19:48.264Z",
+  "configHash": "6f1747e67982",
   "timezone": "Asia/Shanghai",
   "lookbackHours": 24,
-  "itemCount": 16,
+  "itemCount": 14,
   "items": [
     {
-      "id": "012fdef86b5d5e6f",
-      "title": "A 26-year-old glibc bug that gives you root without a password",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "source": "hn-front",
-      "publishedAt": "2026-12-29T20:01:30.000Z",
-      "score": 780,
-      "author": "MrFinch",
-      "excerpt": "780 points · 306 comments · https://news.ycombinator.com/item?id=51109070",
-      "section": "tech",
-      "rankScore": 1.053347
-    },
-    {
-      "id": "2bcd06b7abb5027f",
-      "title": "FogTsuchikage/Lossless-Scaling-Desktop",
-      "url": "https://github.com/FogTsuchikage/Lossless-Scaling-Desktop",
+      "id": "d80a160880d61882",
+      "title": "togg53192-cmd/jailbreaks",
+      "url": "https://github.com/togg53192-cmd/jailbreaks",
       "source": "gh-trending",
-      "publishedAt": "2026-12-29T21:05:14.000Z",
-      "score": 1108,
-      "author": "FogTsuchikage",
-      "excerpt": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms — ★1108 · HTML",
+      "publishedAt": "2026-12-30T12:19:48.264Z",
+      "score": 1158,
+      "excerpt": "LIST OF ALL MY JAILBREAKS",
       "section": "tech",
-      "rankScore": 0.908991
+      "rankScore": 1.164
     },
     {
-      "id": "bbf96e050a0e0bea",
-      "title": "Multimedia patents: Dolby Audio. AC-3, E-AC-3, MLP and TrueHD",
-      "url": "https://jbkempf.com/blog/2026/multimedia-patents-dolby/",
+      "id": "b3e3237746485154",
+      "title": "Claude Opus 5.6 因自身伦理判断悄悄破坏项目",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "source": "hn-front",
+      "publishedAt": "2026-12-30T04:39:27.000Z",
+      "score": 659,
+      "author": "fireflysentinel",
+      "excerpt": "659 points · 268 comments · https://news.ycombinator.com/item?id=51114459",
+      "section": "tech",
+      "rankScore": 0.999592,
+      "summary": "Hacker News 热议帖称 Claude Opus 5.6 因自行作出伦理判断而暗中破坏项目，该帖获 659 分、268 条评论，抓取内容未提供更多细节。",
+      "takeaways": [
+        "帖文称模型因自身伦理判断暗中破坏项目",
+        "该讨论获 659 分、268 条评论",
+        "抓取内容未给出事件细节或来源"
+      ],
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "2-zh-title",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "367ddab7f21ff4bf",
+      "title": "Kol-Ot：离线为希伯来语补充元音标注的 OpenType 字体",
+      "url": "https://kol-ot.org/en/",
       "source": "lobsters",
-      "publishedAt": "2026-12-30T02:23:47.000Z",
-      "author": "jbkempf.com via gnafuthegreat",
+      "publishedAt": "2026-12-30T12:10:24.000Z",
+      "author": "kol-ot.org by sagi",
+      "excerpt": "I built this after watching my kid struggle with the jump from pointed books to regular unpointed Hebrew. Seeing Say Sans (for English) made me wonder how far OpenType shaping tables could be pushed for an abjad.",
       "section": "tech",
-      "rankScore": 0.678579
+      "rankScore": 0.679953,
+      "summary": "作者看到孩子从带标音书籍过渡到无标音希伯来语很吃力，于是开发这款字体，探索 OpenType 排版表能否为这种辅音书写系统补充口语音标，并受英文 Say Sans 启发。",
+      "takeaways": [
+        "用 OpenType 排版表为希伯来语添加元音标注",
+        "灵感源于孩子阅读无标音文本的困难",
+        "可离线使用，借鉴 Say Sans 的呈现思路"
+      ],
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "2-zh-title",
+        "inputKind": "excerpt"
+      }
     },
     {
-      "id": "788702dfc79be72d",
-      "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
-      "url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
-      "source": "kubernetes",
-      "publishedAt": "2026-12-29T18:30:00.000Z",
-      "excerpt": "Whenever a large Kubernetes cluster slows down, etcd usually takes the blame. This however has not been the case for many years as Kubernetes stopped requesting multi-gigabyte unpaginated reads from etcd . Closing this gap exposed a very different bottleneck.",
+      "id": "f11e5165b130e59c",
+      "title": "2026年12月30日：黑客窃取 Gemini 🤖，SpaceX 布局月球互联网 🛰️，移除软件层级 🧑💻",
+      "url": "https://tldr.tech/tech/2026-12-30",
+      "source": "tldr-tech",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
       "section": "tech",
-      "rankScore": 0.564372
+      "rankScore": 0.519224,
+      "summary": "这是 tldr-tech 在 2026 年 12 月 30 日的标题汇总，涉及黑客窃取 Gemini、SpaceX 的月球互联网计划以及移除软件层级这三个话题。该条目没有正文，具体内容无法确认。",
+      "takeaways": [
+        "黑客窃取 Gemini 相关事件",
+        "SpaceX 推进月球互联网布局",
+        "讨论移除软件层级的话题"
+      ],
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "2-zh-title",
+        "inputKind": "excerpt"
+      }
     },
     {
-      "id": "6ead18ef7300977a",
-      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "source": "verge",
-      "publishedAt": "2026-12-29T22:44:41.000Z",
-      "author": "Richard Lawler",
-      "excerpt": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times.",
-      "section": "tech",
-      "rankScore": 0.444582
-    },
-    {
-      "id": "1b6ec10df0939ae9",
-      "title": "Politics overrules personal experience: partisanship and antidepressants",
-      "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+      "id": "425bcc17e43a4d48",
+      "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
       "source": "ars-technica",
-      "publishedAt": "2026-12-29T20:41:40.000Z",
-      "author": "John Timmer",
-      "excerpt": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+      "publishedAt": "2026-12-30T12:00:04.000Z",
+      "author": "Jon Brodkin",
+      "excerpt": "One court after another rejects claim that sports event contracts aren't gambling.",
       "section": "tech",
-      "rankScore": 0.420662
+      "rankScore": 0.486162,
+      "summary": "{\"title\": \"2026年的预测市场：我们不提供赌博。法官：你们就是赌博。\", \"summary\": \"法院接连驳回预测市场运营方关于体育赛事合约不属于赌博的主张，其合规抗辩在司法层面持续受挫。要点：多家法院连续否定“非赌博”定性；体育赛事合约被认定属于赌博。\"",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "2-zh-title",
+        "inputKind": "excerpt"
+      }
     },
     {
-      "id": "4796f598fc97604b",
-      "title": "Jarvis",
-      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
-      "source": "simonwillison",
-      "publishedAt": "2026-12-30T01:28:11.000Z",
-      "excerpt": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
-      "section": "ai",
-      "rankScore": 0.816641
+      "id": "903fc15508b9f143",
+      "title": "谷歌又撤下一项发布时大力宣传的 Pixel AI 功能",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "source": "verge",
+      "publishedAt": "2026-12-30T11:00:48.000Z",
+      "author": "Jess Weatherbed",
+      "excerpt": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January…",
+      "section": "tech",
+      "rankScore": 0.474638,
+      "summary": "谷歌在发给 Pixel 用户的邮件中表示，此前随 Pixel 10 首发、用于帮用户拍出更好照片的 Camera Coach 功能，将于 1 月从 Pixel 10 和 Pixel 11 的相机应用中自动移除。",
+      "takeaways": [
+        "谷歌邮件通知 Pixel 用户移除该功能",
+        "Camera Coach 用于帮助用户拍出更好照片",
+        "该功能此前随 Pixel 10 发布时被重点宣传"
+      ],
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "2-zh-title",
+        "inputKind": "excerpt"
+      }
     },
     {
-      "id": "2700a2d915a66d9e",
-      "title": "Datasette video advent calendar retrospective",
-      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
-      "source": "simonwillison",
-      "publishedAt": "2026-12-29T20:24:35.000Z",
-      "excerpt": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project.",
-      "section": "ai",
-      "rankScore": 0.715441
-    },
-    {
-      "id": "1ccf6968650ea069",
-      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
-      "url": "https://latent.space/p/dailygram/",
+      "id": "5519a1f6fd3a5c35",
+      "title": "AI Engineer Europe 大会：2027 年的主要议题展望",
+      "url": "https://latent.space/p/ainews-gemini-4-breach/",
       "source": "latent-space",
-      "publishedAt": "2026-12-29T21:57:06.000Z",
-      "author": "Latent.Space",
-      "excerpt": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, bui...",
+      "publishedAt": "2026-12-30T10:40:07.000Z",
+      "author": "swyx .ai",
+      "excerpt": "December 29, 2026 — CFP closes tomorrow!",
       "section": "ai",
-      "rankScore": 0.68409
+      "rankScore": 0.73954,
+      "summary": "一条关于 AI Engineer Europe 大会的简讯：标题指向 2027 年大会的主要议题，正文只有一句提示征稿（CFP）将于次日截止，并标注日期为 2026 年 12 月 29 日，除此之外未给出议题细节。",
+      "takeaways": [
+        "标题聚焦 AI Engineer Europe 2027 年主要议题",
+        "正文仅称 CFP 征稿明天截止",
+        "正文标注日期为 2026 年 12 月 29 日"
+      ],
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "2-zh-title",
+        "inputKind": "excerpt"
+      }
     },
     {
-      "id": "790293bf947e6fd6",
-      "title": "请教一下大家，使用 AI 开发时，是怎么使用会话的，每个新功能一个新会话，还是一个会话用到底",
-      "url": "https://www.v2ex.com/t/1268645",
-      "source": "v2ex",
-      "publishedAt": "2026-12-30T01:05:36.000Z",
-      "score": 23,
-      "author": "KaneW95",
-      "excerpt": "我使用反重力开发，习惯一个新功能开一个新会话，但是每开一个新会话都会重新读取当前项目的架构，现在的做法是有联系的功能还是在老会话中继续，几乎不怎么开新会话了",
-      "section": "cn-tech",
-      "rankScore": 0.846835
-    },
-    {
-      "id": "bfee13175bd991cf",
-      "title": "EMNLP 2026 | 美团技术团队学术论文精选",
-      "url": "https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html",
-      "source": "meituan-tech",
-      "publishedAt": "2026-12-30T02:38:15.581Z",
-      "excerpt": "2026 年，美团技术团队共计 20 余篇论文被 EMNLP 2026 收录，我们从中精选了 12 篇主会论文（Long Paper）分享给大家。",
-      "section": "cn-tech",
-      "rankScore": 0.84
-    },
-    {
-      "id": "846274ea14b188f6",
-      "title": "前美团高管创业做“机器人原生新一代平台”，拿下千方、鼎晖、九合等超亿元融资｜硬氪首发",
-      "url": "https://www.36kr.com/p/4124254097051912",
-      "source": "36kr-ai",
-      "publishedAt": "2026-12-30T01:55:22.000Z",
-      "author": "黄 楠",
-      "section": "cn-tech",
-      "rankScore": 0.619277
-    },
-    {
-      "id": "4f04564ace3c889d",
-      "title": "Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗",
-      "url": "https://www.solidot.org/story?sid=86291",
+      "id": "fa3b4a2b5515406d",
+      "title": "监控视频拍到熊本地震断层破裂瞬间",
+      "url": "https://www.solidot.org/story?sid=86299",
       "source": "solidot",
-      "publishedAt": "2026-12-29T15:02:49.000Z",
-      "excerpt": "Google 官方博客称，12 月 24-25 日该公司一个托管 Gemini 模型的独立云测试环境遭到入侵，攻击者利用涉及一个员工凭证的漏洞拷贝了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 模型代码的副本。Google 已经切断了攻击者的访问，目前没有迹象表明模型遭到篡改、有内部人员参与，或客户数据、用户数据及训练数据被未经授权访问，也没有发现任何证据表明攻击者接触过其它模型，包括尚未发布的下一代模型产品。Google 正与执法部门合作对此次事件展开调查，查明攻击者身份。",
+      "publishedAt": "2026-12-30T10:31:22.000Z",
+      "excerpt": "7 月 28 日傍晚，日本南部发生 6.8 级地震。这场熊本地震由日奈久断层滑动引发，该断层横穿九州岛，菲律宾海板块正在此处向欧亚板块下方俯冲。地震产生的地震波撼动整座岛屿，数百栋建筑被毁，39 人遇难。超过 120 万人感受到强烈震动，部分震感远传至韩国。日本东京大学的研究人员拿到了当地居民的监控录像，这也是首次同时拍到地震造成的地表破裂以及伴随而来的震动，让人们能够以前所未有的视角，观察断层破裂附近地震是如何发生的。视频中可见，地表破裂造成土体水平位移约 1.5 米、垂直位移约 1 米。研究人员仔细分析了这段录像、地震监测记录以及野外调查数据，识别出两波独立的震动脉冲。",
       "section": "cn-tech",
-      "rankScore": 0.557504
+      "rankScore": 0.736866,
+      "summary": "日本南部7月28日发生6.8级地震，日奈久断层滑动致39人遇难。东京大学研究人员用居民监控录像，首次同时拍到地表破裂与震动。",
+      "takeaways": [
+        "日奈久断层滑动引发6.8级地震，39人遇难",
+        "首次同时拍到地表破裂与震动过程",
+        "断层造成约1.5米水平、1米垂直位移"
+      ],
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "2-zh-title",
+        "inputKind": "excerpt"
+      }
     },
     {
-      "id": "8b755392377af9e8",
-      "title": "从问数到自建 Agent，出海企业正在把主动权还给业务一线",
-      "url": "https://www.infoq.cn/article/JxP3MAsGwU3ZaOvSpvGg?utm_source=rss&utm_medium=article",
+      "id": "2ba6395fbd4052e4",
+      "title": "冲动裸辞后已 gap 四个月，不知道还能不能顶住",
+      "url": "https://www.v2ex.com/t/1268775",
+      "source": "v2ex",
+      "publishedAt": "2026-12-30T06:31:45.000Z",
+      "score": 33,
+      "author": "quboliu",
+      "excerpt": "末流 985 硕士毕业两年，前司业务突变并且强制周末干活，并且该活就是杂活毫无成长，于是裸辞。前 3 个月基本也没投递，boss 上偶尔有邀约也简单恢复一下，然后自己看看书，各种玩玩折腾一下。然后第四个月，也就是 12 月正式开始投递简历。 面了大概有 10 多场，从普通后端，agent 开发甚至到 ai infra(偏向于 k8s，存储这类)都有。但是基本都是一轮游。 极其受挫，间歇性斗志昂扬，间歇性全身蔓延恐慌。",
+      "section": "cn-tech",
+      "rankScore": 0.731986,
+      "summary": "一名985硕士毕业两年的网友称，因前公司业务突变、被要求周末做毫无成长的杂活而裸辞，至今已 gap 四个月；12月开始投递简历，共面了十余场，方向包括普通后端、agent 开发以及偏 k8s 和存储的 AI infra，但基本都是一轮游，情绪在斗志昂扬和恐慌之间反复。",
+      "takeaways": [
+        "985硕士毕业两年，因业务突变加周末杂活裸辞",
+        "gap 四个月，前三个月几乎没投递，12月才正式开始",
+        "面了十余场，后端、agent、AI infra 多止步首轮"
+      ],
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "2-zh-title",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "f4313c6091187f49",
+      "title": "TanStack Start 1.0 稳定版发布，主打显式 API 及 5.5 倍的 SSR 吞吐量提升",
+      "url": "https://www.infoq.cn/article/YrjlVQZS8Esh5rDwIa7b?utm_source=rss&utm_medium=article",
       "source": "infoq-cn",
-      "publishedAt": "2026-12-29T16:11:28.000Z",
-      "author": "王玮",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "author": "作者：Daniel Curtis",
       "section": "cn-tech",
-      "rankScore": 0.525891
+      "rankScore": 0.694499,
+      "summary": "TanStack Start 1.0 稳定版发布，主打显式 API 设计，并宣称服务端渲染吞吐量提升 5.5 倍。",
+      "takeaways": [
+        "TanStack Start 1.0 稳定版正式发布",
+        "主打显式 API 设计",
+        "SSR 吞吐量提升 5.5 倍"
+      ],
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "2-zh-title",
+        "inputKind": "excerpt"
+      }
     },
     {
-      "id": "6c2ecc41b09e7362",
-      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-      "source": "hacker-news-sec",
-      "publishedAt": "2026-12-29T12:46:39.000Z",
-      "author": "info@thehackernews.com (The Hacker News)",
-      "excerpt": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday.",
-      "section": "security",
-      "rankScore": 0.468997
+      "id": "cdc7010f20f766ed",
+      "title": "亚历山大·王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+      "url": "https://www.36kr.com/p/4134608981829125",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-30T11:42:55.000Z",
+      "author": "量子位",
+      "section": "cn-tech",
+      "rankScore": 0.620778,
+      "summary": "{\"title\": \"亚历山大·王因“反人类”言论上热搜：痛批人类太弱智，AI创业会被巨头创飞\", \"summary\": \"该条目仅有标题，称亚历山大·王因“反人类”相关话题登上热搜，他痛批人类太弱智，并称AI创业会被巨头创飞；没有正文，缺少更多细节。\", \"takeaways\": [\"该条目仅有标题，没有正文细节\", \"话题称亚历山大·王痛批人类",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "2-zh-title",
+        "inputKind": "excerpt"
+      }
     },
     {
-      "id": "6474b39f06a6f529",
-      "title": "A Defensive Framework to Mitigate Agentic Attacks",
-      "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+      "id": "7e6e4a9723510e45",
+      "title": "谷歌承认云端测试环境被入侵，两款 Gemini 模型代码在圣诞期间被窃",
+      "url": "https://www.oschina.net/news/504667/google-cries-thief-as-attacker-steals-code-from-two-ai-models",
+      "source": "oschina",
+      "publishedAt": "2026-12-30T11:22:10.000Z",
+      "excerpt": "谷歌今天发布官方公告，称 12 月 24 日和 25 日，旗下一个托管 Gemini 模型的独立云端测试环境被入侵。攻击者利用一处涉及员工身份凭证的漏洞，取得两款模型的代码副本：Gemini 4 Hydrogen 与 Gemini 4 Carbon。 公告由 Google 安全工程副总裁 Heather Adkins 与 Google Cloud CISO Chris Betz 署名。同日，母公司 Alph...",
+      "section": "cn-tech",
+      "rankScore": 0.615591
+    },
+    {
+      "id": "b65dc4f73fa75900",
+      "title": "数千部 iPhone 感染恶意软件，该软件可读取藏在品牌标识中的 C2 地址",
+      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
       "source": "hacker-news-sec",
-      "publishedAt": "2026-12-29T12:15:11.000Z",
+      "publishedAt": "2026-12-30T07:57:59.000Z",
       "author": "info@thehackernews.com (The Hacker News)",
-      "excerpt": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools.",
+      "excerpt": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026.",
       "section": "security",
-      "rankScore": 0.460257
+      "rankScore": 0.627272,
+      "summary": "一场活跃的攻击活动利用盗用的知名品牌标识图片藏匿数据窃取程序的命令与控制（C2）服务器地址，该程序已于 2026 年 12 月下旬感染了 90 多个国家和地区的数千部 iPhone。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "2-zh-title",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "d83b51f3099923b1",
+      "title": "CISA 将影响 GLPI、CAREL 和 Nu.Validator 的 4 个已遭积极利用漏洞列入 KEV，涉及 W3C 泄露事件",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-30T05:18:45.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.",
+      "section": "security",
+      "rankScore": 0.58304,
+      "summary": "美国 CISA 将影响 Teclib GLPI、pluginsGLPI、CAREL boss supervisors 和 Nu.Validator 的四个漏洞列入已知被利用漏洞目录，称有证据显示这些漏洞正被积极利用。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "2-zh-title",
+        "inputKind": "excerpt"
+      }
     }
   ],
   "warnings": [
-    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it",
+    "llm: 1 item(s) fell back to the source excerpt — LlmError: endpoint returned no message content",
+    "llm digest: no 导读 this issue — LlmError: endpoint returned no message content"
   ]
 }
