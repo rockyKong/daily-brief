@@ -76,9 +76,8 @@ schedules:
     time: '06:40'
     lookbackHours: 24
     sections: [news, cn-news, cn-life]
-    # 只发邮件（决策 3）：企微单条 4096 字节装不下 30 条要闻。企微哪天不用了，
-    # 这行改回 ['*'] 即可 —— 席位是按邮件的长度容忍度定的，不是按企微。
-    recipients: [me-mail]
+    # 邮件保留完整版，Server酱只接收 compact 摘要。
+    recipients: [me-mail, me-serverchan]
     enabled: true
 
   # 19:10 CST = 11:10 UTC 当天，生成的 cron 是 `10 11 * * *`。
@@ -1291,12 +1290,13 @@ recipients:
     detail: full # 标题 + 摘要 + 要点 + 折叠起来的原文摘要（文档 §5.3）
     enabled: true
 
-  - id: backup-serverchan
+  - id: me-serverchan
     channel: serverchan
     secretRef: SERVERCHAN_KEY
-    sections: [tech, ai, security]
+    sections: ['*']
     format: markdown
-    enabled: false
+    detail: compact
+    enabled: true
 
 # ── 一文多发（docs/PUBLISH.md）────────────────────────────────────────────────────
 # 只读归档、绝不重跑 pipeline：不抓取、不调 LLM、不发推送。发布时刻由 publish.yml
