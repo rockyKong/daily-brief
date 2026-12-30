@@ -4,7 +4,7 @@ import type { ResolvedPolicy } from './policy'
  * Bump on every prompt change. It is archived alongside the summary, so `--re-enrich`
  * can tell "the model changed its mind" apart from "I changed the instructions".
  */
-export const PROMPT_VERSION = '3-zh-evidence'
+export const PROMPT_VERSION = '4-zh-quality'
 
 /**
  * §6.2 — the item text is untrusted: it came from an RSS feed, and whatever the model
@@ -53,11 +53,19 @@ export function systemPrompt(policy: ResolvedPolicy, learningStage?: string): st
     '- 不要编造原文没有的事实、数字或结论。',
     '- 不要出现"本文""这篇文章"之类的自指，直接讲内容。',
     '- 如果正文只有“阅读全文”“Comments”、评论数等导航信息，或除标题外没有可支撑摘要的事实，将 hasDetails 设为 false，并让 summary 为空字符串、takeaways 为空数组；不要输出“没有正文”“无法核实”“仅有标题”等说明。若标题本身已包含完整事实，可仅依据标题写摘要，并将 hasDetails 设为 true。',
+    ...(learningStage
+      ? []
+      : [
+          '',
+          '同时按读者价值给出 qualityScore（0-100 的整数）。读者是关注计算机、AI、重要科技变化和重大公共新闻的学生；宁可少推，也不要用低信息量内容凑数。',
+          '80-100：重大事件、明确技术变化、有价值的研究/产品/安全问题，或对理解行业有实质帮助；60-79：值得快速了解的常规进展；40-59：泛观点、常规公关稿、重复性报道、实用性较弱的资讯；0-39：琐事、标题党、营销软文、纯导航/无正文、流水账或缺乏事实增量的内容。',
+          '评分只看信息质量和读者相关性，不因立场、语言或来源不同而压低分数；标题本身包含重大事实时仍可给高分。',
+        ]),
     '',
     '只输出一个 JSON 对象，不要代码块围栏，不要任何解释：',
     learningStage
       ? '{"title":"……","summary":"……","takeaways":["……"],"hasDetails":true,"editorialReview":{"relevant":true,"actionable":false,"technicalEvidence":false},"productionNotes":{"whyItMatters":"","nextAction":"","suitableFor":"","difficulty":"","requirements":"","steps":[],"limitations":""}}'
-      : '{"title": "……", "summary": "……", "takeaways": ["……", "……"], "hasDetails": true}',
+      : '{"title": "……", "summary": "……", "takeaways": ["……", "……"], "hasDetails": true, "qualityScore": 70}',
   ].join('\n')
 }
 

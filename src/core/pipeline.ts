@@ -271,6 +271,7 @@ export async function run(options: RunOptions): Promise<RunResult> {
     cappedByChars: 0,
     succeeded: 0,
     failed: 0,
+    qualityDropped: 0,
     fullText: 0,
     fullTextFailed: 0,
     fetchDurationMs: 0,

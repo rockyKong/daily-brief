@@ -152,6 +152,18 @@ describe('sanitizeResponse — the whole-answer path', () => {
     })
   })
 
+  it('normalizes an advisory quality score', () => {
+    expect(
+      sanitizeResponse('{"summary":"重要新闻","takeaways":[],"qualityScore":"82"}', 180),
+    ).toMatchObject({ summary: '重要新闻', qualityScore: 82 })
+    expect(
+      sanitizeResponse('{"summary":"重要新闻","takeaways":[],"qualityScore":130}', 180),
+    ).toMatchObject({ qualityScore: 100 })
+    expect(
+      sanitizeResponse('{"summary":"重要新闻","takeaways":[],"qualityScore":"bad"}', 180),
+    ).not.toHaveProperty('qualityScore')
+  })
+
   it('promotes the first takeaway when the summary field is empty', () => {
     const raw = '{"summary":"","takeaways":["实际要点","第二点"]}'
     expect(sanitizeResponse(raw, 180)).toEqual({ summary: '实际要点', takeaways: ['第二点'] })

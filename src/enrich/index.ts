@@ -59,6 +59,8 @@ export interface EnrichStats {
   cappedByChars: number
   succeeded: number
   failed: number
+  /** Items removed by the semantic quality gate after a successful model response. */
+  qualityDropped: number
   /** Items whose article was actually read — the M2 number that says the milestone works. */
   fullText: number
   /** Items that asked for the article and got the excerpt instead. Quality loss, not failure. */
@@ -101,6 +103,7 @@ function emptyStats(status: EnrichStatus, model: string, plan?: EnrichPlan): Enr
     cappedByChars: plan?.cappedByChars ?? 0,
     succeeded: 0,
     failed: 0,
+    qualityDropped: 0,
     fullText: 0,
     fullTextFailed: 0,
     fetchDurationMs: 0,
@@ -157,6 +160,7 @@ async function summarizeOne(
   onFailure: (message: string) => void,
   describeError: (err: unknown) => string,
   learningStage?: string,
+  quality?: LlmConfig['quality'],
 ): Promise<{
   id: string
   title?: string
@@ -165,6 +169,8 @@ async function summarizeOne(
   meta: SummaryMeta
   productionNotes?: Item['productionNotes']
   rejected?: boolean
+  qualityScore?: number
+  qualityRejected?: boolean
 } | null> {
   try {
     const result = await client.complete(
@@ -179,8 +185,15 @@ async function summarizeOne(
       onFailure('model returned nothing usable after sanitizing')
       return null
     }
+    const qualityRejected =
+      !learningStage &&
+      quality?.enabled === true &&
+      typeof clean.qualityScore === 'number' &&
+      clean.qualityScore < quality.minScore
     return {
       ...(learningStage ? { rejected: rejectsDramaReview(result.content, task.sectionId) } : {}),
+      ...(clean.qualityScore === undefined ? {} : { qualityScore: clean.qualityScore }),
+      ...(qualityRejected ? { qualityRejected: true } : {}),
       id: task.item.id,
       ...(clean.title ? { title: clean.title } : {}),
       summary: clean.summary,
@@ -443,9 +456,14 @@ export async function enrichSections(
       (message) => failures.push(message),
       describeError,
       ctx.learningStage,
+      llm.quality,
     )
     if (result) {
-      if (result.rejected) rejected.add(result.id)
+      if (result.rejected || result.qualityRejected) rejected.add(result.id)
+      if (result.qualityRejected) {
+        stats.qualityDropped += 1
+        log(`quality: dropped ${result.qualityScore}/${llm.quality.minScore} · ${task.item.title}`)
+      }
       summaries.set(result.id, {
         ...(result.title ? { title: result.title } : {}),
         summary: result.summary,
@@ -470,7 +488,8 @@ export async function enrichSections(
   }))
   let digest: BriefDigest | undefined
   const digestFailures: string[] = []
-  if (wantsDigest) {
+  const hasKeptItems = enrichedSections.some((section) => section.items.length > 0)
+  if (wantsDigest && hasKeptItems) {
     const outcome = await generateDigest(enrichedSections, llm, client, describeError)
     stats.attempts += outcome.attempts
     stats.promptTokens += outcome.promptTokens
@@ -492,7 +511,7 @@ export async function enrichSections(
     stats,
     ...(digest ? { digest } : {}),
     warnings: [
-      ...(rejected.size
+      ...(ctx.learningStage && rejected.size
         ? [
             `内容复核：AI 辅助排除 ${rejected.size} 条缺少相关性或操作、技术证据的内容；未自动补位。`,
           ]

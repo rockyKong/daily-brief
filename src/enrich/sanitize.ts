@@ -82,6 +82,7 @@ export interface SanitizedSummary {
   title?: string
   summary: string
   takeaways: string[]
+  qualityScore?: number
 }
 
 interface ParsedModelObject {
@@ -90,6 +91,7 @@ interface ParsedModelObject {
   digest?: unknown
   takeaways?: unknown
   hasDetails?: unknown
+  qualityScore?: unknown
 }
 
 const TITLE_MAX_CHARS = 160
@@ -108,6 +110,14 @@ function isMetaOnlyText(value: string): boolean {
     normalized.length <= 140 &&
     META_ONLY_PATTERNS.some((pattern) => pattern.test(normalized))
   )
+}
+
+/** Scores are advisory; malformed values become `undefined` so callers fail open. */
+function sanitizeScore(value: unknown): number | undefined {
+  if (typeof value === 'boolean') return undefined
+  const numeric = typeof value === 'string' ? Number.parseFloat(value) : value
+  if (typeof numeric !== 'number' || !Number.isFinite(numeric)) return undefined
+  return Math.round(Math.min(100, Math.max(0, numeric)))
 }
 
 /** Decode a JSON string body that may have been cut off before its closing quote. */
@@ -193,6 +203,8 @@ export function sanitizeResponse(raw: string, maxChars: number): SanitizedSummar
   const title = sanitizeText(typeof parsed.title === 'string' ? parsed.title : '', TITLE_MAX_CHARS)
   const summary = sanitizeText(typeof parsed.summary === 'string' ? parsed.summary : '', maxChars)
   const takeaways = sanitizeTakeaways(parsed.takeaways, maxChars)
+  const qualityScore = sanitizeScore(parsed.qualityScore)
+  const scoreField = qualityScore === undefined ? {} : { qualityScore }
   const explicitNoDetails = parsed.hasDetails === false
   const onlyLacksEvidence =
     summary !== '' &&
@@ -202,7 +214,7 @@ export function sanitizeResponse(raw: string, maxChars: number): SanitizedSummar
   if (explicitNoDetails || onlyLacksEvidence) {
     // A title-only source should render as a headline link, not as several bullets
     // explaining that the model was not given enough text.
-    return title ? { title, summary: '', takeaways: [] } : null
+    return title ? { title, summary: '', takeaways: [], ...scoreField } : null
   }
 
   if (summary === '') {
@@ -213,9 +225,10 @@ export function sanitizeResponse(raw: string, maxChars: number): SanitizedSummar
       ...(title ? { title } : {}),
       summary: takeaways[0]!,
       takeaways: takeaways.slice(1),
+      ...scoreField,
     }
   }
-  return { ...(title ? { title } : {}), summary, takeaways }
+  return { ...(title ? { title } : {}), summary, takeaways, ...scoreField }
 }
 
 /**

@@ -120,6 +120,44 @@ describe('enrichSections — the happy path', () => {
     expect(after.takeaways).toBeUndefined()
   })
 
+  it('drops items whose quality score is below the configured threshold', async () => {
+    const lowScore = answering(
+      JSON.stringify({
+        title: '琐事标题',
+        summary: '一条信息量很低的资讯。',
+        takeaways: [],
+        qualityScore: 35,
+      }),
+    )
+    const result = await enrichSections(
+      sections(item({})),
+      llm({ quality: { enabled: true, minScore: 70 } }),
+      ctx(lowScore),
+    )
+    expect(result.sections[0]!.items).toHaveLength(0)
+    expect(result.stats.qualityDropped).toBe(1)
+  })
+
+  it('keeps high-scoring items and fails open when the score is missing', async () => {
+    const highScore = answering(
+      JSON.stringify({ summary: '重要技术变化', takeaways: [], qualityScore: 88 }),
+    )
+    const scored = await enrichSections(
+      sections(item({ id: 'scored' })),
+      llm({ quality: { enabled: true, minScore: 70 } }),
+      ctx(highScore),
+    )
+    expect(scored.sections[0]!.items).toHaveLength(1)
+    expect(scored.stats.qualityDropped).toBe(0)
+
+    const unscored = await enrichSections(
+      sections(item({ id: 'unscored' })),
+      llm({ quality: { enabled: true, minScore: 70 } }),
+      ctx(GOOD),
+    )
+    expect(unscored.sections[0]!.items).toHaveLength(1)
+  })
+
   it('records where the summary came from', async () => {
     const result = await enrichSections(sections(item({})), llm(), ctx(GOOD))
     expect(result.sections[0]!.items[0]!.summaryMeta).toEqual({

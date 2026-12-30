@@ -499,6 +499,17 @@ export const llmSchema = z
         maxCharsPerItem: z.number().int().min(40).max(1000).default(120),
       })
       .default({}),
+    /**
+     * Semantic quality gate. The model scores each summarized item; scores below the
+     * threshold are removed after enrichment. Missing/malformed scores and LLM failures
+     * fail open so an endpoint problem does not silently turn the brief empty.
+     */
+    quality: z
+      .object({
+        enabled: z.boolean().default(true),
+        minScore: z.number().int().min(0).max(100).default(65),
+      })
+      .default({}),
   })
   .default({})
 
