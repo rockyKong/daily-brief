@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-30",
+  "slot": "evening",
+  "scheduleId": "evening",
+  "generatedAt": "2026-12-30T19:26:04.956Z",
+  "configHash": "e46c1aa41f44",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 14,
+  "itemCount": 6,
+  "items": [
+    {
+      "id": "922af610bfef038a",
+      "title": "Uber 将超大规模数据湖迁移上云，全程未中断生产",
+      "url": "https://www.infoq.com/news/2026/12/uber-data-lake-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+      "source": "infoq-arch",
+      "publishedAt": "2026-12-30T17:00:00.000Z",
+      "author": "Sergio De Simone",
+      "excerpt": "Uber completed a three-year migration of its 750 petabytes, on-premises Hadoop-based data lake to Google Cloud Platform, maintaining uninterrupted production operations throughout the process.",
+      "section": "tech",
+      "rankScore": 0.67772,
+      "summary": "Uber 用三年时间把 750 PB 的本地 Hadoop 数据湖迁移到 Google Cloud Platform，整个迁移过程中生产业务持续运行、未中断。",
+      "takeaways": [
+        "Uber 完成 750 PB 数据湖上云迁移",
+        "数据湖原本基于本地 Hadoop 部署",
+        "全程三年，生产业务零中断"
+      ],
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "e0007e508fddf0a6",
+      "title": "深入解析 NSO 零点击 iMessage 漏洞利用（2021）",
+      "url": "https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html",
+      "source": "lobsters",
+      "publishedAt": "2026-12-30T17:33:10.000Z",
+      "author": "projectzero.google via madsmtm",
+      "section": "tech",
+      "rankScore": 0.630075,
+      "summary": "Google Project Zero 详细分析了 Citizen Lab 捕获的 NSO FORCEDENTRY 零点击 iMessage 漏洞利用，称该漏洞利用是其见过技术最复杂的之一；该漏洞已于 2021 年 9 月 13 日在 iOS 14.8 中修复，编号为 CVE-2021-30860。",
+      "takeaways": [
+        "FORCEDENTRY 是针对 iMessage 的零点击漏洞利用",
+        "Project Zero 称其技术复杂度罕见",
+        "已在 iOS 14.8 修复为 CVE-2021-30860"
+      ],
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "fulltext"
+      }
+    },
+    {
+      "id": "bdfd1a92aa4d14e3",
+      "title": "哈勃发现一颗被母星磁场吸走大气的系外行星",
+      "url": "https://www.solidot.org/story?sid=86301",
+      "source": "solidot",
+      "publishedAt": "2026-12-30T16:01:27.000Z",
+      "excerpt": "NASA 哈勃太空望远镜发现一颗太靠近母星，正被母星磁场虹吸的系外行星。这颗海王星大小的行星被称为 DS Tucanae A b，距离母星 DS Tuc A 大约 1300 万公里，公转一周仅八天。DS Tuc A 是一颗年轻的类太阳恒星，距离地球仅 140 光年。对行星的大气观测发现，其氢气正以每秒 100 到 400 公里被恒星吸取。研究人员估计，行星物质流失的速度可能超过每 10 亿年损失相当于四个地球质量的物质。这颗行星的质量不足地球的 15 倍，意味着其庞大的大气层最终可能会完全蒸发殆尽，仅剩一个致密的岩石内核。",
+      "section": "cn-tech",
+      "rankScore": 0.662811,
+      "summary": "哈勃望远镜发现系外行星 DS Tucanae A b 正被母星磁场吸走氢气，其大气可能最终蒸发殆尽。• 行星距母星约1300万公里，8天公转一圈 • 氢气流失速度每秒100-400公里 • 质量不足地球15倍，可能只剩岩石内核",
+      "takeaways": [
+        "行星距母星约1300万公里，8天公转一圈",
+        "氢气流失速度每秒100-400公里",
+        "质量不足地球15倍，可能只剩岩石内核"
+      ],
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "7e6e4a9723510e45",
+      "title": "谷歌承认云端测试环境遭入侵，两款 Gemini 模型代码在圣诞期间被窃",
+      "url": "https://www.oschina.net/news/504667/google-cries-thief-as-attacker-steals-code-from-two-ai-models",
+      "source": "oschina",
+      "publishedAt": "2026-12-30T11:22:10.000Z",
+      "excerpt": "谷歌今天发布官方公告，称 12 月 24 日和 25 日，旗下一个托管 Gemini 模型的独立云端测试环境被入侵。攻击者利用一处涉及员工身份凭证的漏洞，取得两款模型的代码副本：Gemini 4 Hydrogen 与 Gemini 4 Carbon。 公告由 Google 安全工程副总裁 Heather Adkins 与 Google Cloud CISO Chris Betz 署名。同日，母公司 Alph...",
+      "section": "cn-tech",
+      "rankScore": 0.422607,
+      "summary": "谷歌公告称，12月24日至25日，旗下一个托管 Gemini 模型的独立云端测试环境遭入侵，攻击者利用员工身份凭证漏洞获取了两款模型的代码副本。被窃代码分别属于 Gemini 4 Hydrogen 与 Gemini 4 Carbon，公告由 Google 安全工程副总裁与 Google Cloud CISO 署名。",
+      "takeaways": [
+        "攻击者利用员工身份凭证漏洞入侵测试环境",
+        "被窃代码副本属于 Gemini 4 Hydrogen 和 Carbon",
+        "公告由安全工程副总裁与 Cloud CISO 署名"
+      ],
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "15fcba0d14fe1c5a",
+      "title": "攻击者利用 Citrix NetScaler 严重漏洞在 8 秒内获取 94 个未授权会话",
+      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-30T15:18:58.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar.",
+      "section": "security",
+      "rankScore": 0.582326,
+      "summary": "SOCRadar 发现，一场大规模攻击活动利用已修复的 Citrix NetScaler 身份验证绕过漏洞，针对数千个端点发起攻击；攻击者在 8 秒内取得 94 个未授权会话。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "cd4f9e6e7244d6d7",
+      "title": "Ubiquiti 修复 UniFi 路由器、网关和防火墙中的严重身份验证绕过漏洞",
+      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-30T15:07:26.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication.",
+      "section": "security",
+      "rankScore": 0.576834,
+      "summary": "UniFi 发布安全更新，修复 UniFi OS 中的 10 个安全漏洞，其中包括可被利用泄露敏感信息并绕过身份验证的严重漏洞。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    }
+  ],
+  "digest": {
+    "text": "谷歌确认圣诞期间云端测试环境被入侵、两款 Gemini 模型代码遭窃，攻击者利用了员工身份凭证漏洞，值得警惕。Citrix NetScaler 漏洞被利用后 8 秒拿到 94 个未授权会话，凸显补丁响应速度就是防线。Uber 用三年把 750PB 本地数据湖迁上云且生产不中断，是超大规模迁移的少见样本。",
+    "meta": {
+      "by": "llm",
+      "model": "deepseek-v4-flash",
+      "promptVersion": "1",
+      "inputKind": "summaries"
+    }
+  },
+  "warnings": [
+    "extract: 1 item(s) fell back to the source excerpt — ExtractError: extracted only 0 chars (< 200)",
+    "extract: 1 item(s) fell back to the source excerpt — ExtractError: extracted only 56 chars (< 200)"
+  ]
+}
