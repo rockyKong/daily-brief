@@ -1211,13 +1211,10 @@ llm:
   # 质量闸，与上面的开关正交：开关回答「这类内容值不值得花钱」，
   # 这里回答「这一条的原始摘要是不是已经够用了」。
   when:
-    excerptShorterThan: 0 # 0 = 不因源摘要较长而跳过；标题仍需翻译成简体中文
-    excerptMatches: # 已知的垃圾 excerpt 指纹（stripPatterns 清完通常会变成空串，空串一律放行）
-      - '^Comments$'
-      - '点击查看原文'
-      - '阅读全文'
-      - 'appeared first on'
-      - '^Read more'
+    # 要让所有入选条目都翻译标题，长度闸和 excerptMatches 触发闸都必须关闭。
+    # 这里的 excerptMatches 是“命中才调用模型”的触发器，不是垃圾过滤黑名单。
+    excerptShorterThan: 0
+    excerptMatches: []
     topPerSection: 0 # 0 = 不按栏限制模型处理条数，所有入选条目都翻译和摘要
     # titleLanguageNot: zh
     # ↑ 故意不开。它与上面的 sections 开关是「与」的关系，一旦设成 zh，
