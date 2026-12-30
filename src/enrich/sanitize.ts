@@ -84,21 +84,67 @@ export interface SanitizedSummary {
   takeaways: string[]
 }
 
+interface ParsedModelObject {
+  title?: unknown
+  summary?: unknown
+  digest?: unknown
+  takeaways?: unknown
+}
+
 const TITLE_MAX_CHARS = 160
+
+/** Decode a JSON string body that may have been cut off before its closing quote. */
+function decodeJsonStringFragment(fragment: string): string {
+  try {
+    return JSON.parse(`"${fragment}"`) as string
+  } catch {
+    return fragment
+      .replace(/\\n/g, '\n')
+      .replace(/\\r/g, '\r')
+      .replace(/\\t/g, '\t')
+      .replace(/\\"/g, '"')
+      .replace(/\\\\/g, '\\')
+  }
+}
+
+/**
+ * Extract one string field from malformed/truncated JSON. The group respects escaped
+ * quotes; an unterminated field runs to the end of the response.
+ */
+function extractJsonStringField(raw: string, field: string): string | null {
+  const pattern = new RegExp(`"${field}"\\s*:\\s*"((?:\\\\.|[^"\\\\])*)(?:"|$)`, 's')
+  const match = raw.match(pattern)
+  return match?.[1] === undefined ? null : decodeJsonStringFragment(match[1])
+}
+
+/**
+ * Last-resort recovery for JSON whose output-token budget ran out before the closing
+ * braces. Only complete scalar fields are trusted; arrays such as `takeaways` are left
+ * for the normal parser because a half-parsed bullet list is worse than no bullets.
+ */
+function extractPartialJsonObject(raw: string): ParsedModelObject | null {
+  const title = extractJsonStringField(raw, 'title')
+  const summary = extractJsonStringField(raw, 'summary')
+  const digest = extractJsonStringField(raw, 'digest')
+  if (title === null && summary === null && digest === null) return null
+  return {
+    ...(title !== null ? { title } : {}),
+    ...(summary !== null ? { summary } : {}),
+    ...(digest !== null ? { digest } : {}),
+  }
+}
 
 /**
  * Models answer with JSON, with JSON inside a code fence, or with prose that happens to
  * contain JSON. Accept all three; a summary is worth one lenient parse, and anything that
  * still does not parse degrades to the excerpt rather than failing the run.
  */
-export function parseModelJson(
-  raw: string,
-): { title?: unknown; summary?: unknown; takeaways?: unknown } | null {
-  const attempt = (text: string) => {
+export function parseModelJson(raw: string): ParsedModelObject | null {
+  const attempt = (text: string): ParsedModelObject | null => {
     try {
       const parsed: unknown = JSON.parse(text)
       return parsed && typeof parsed === 'object' && !Array.isArray(parsed)
-        ? (parsed as { title?: unknown; summary?: unknown; takeaways?: unknown })
+        ? (parsed as ParsedModelObject)
         : null
     } catch {
       return null
@@ -109,8 +155,11 @@ export function parseModelJson(
   if (direct) return direct
   const start = trimmed.indexOf('{')
   const end = trimmed.lastIndexOf('}')
-  if (start >= 0 && end > start) return attempt(trimmed.slice(start, end + 1))
-  return null
+  if (start >= 0 && end > start) {
+    const embedded = attempt(trimmed.slice(start, end + 1))
+    if (embedded) return embedded
+  }
+  return extractPartialJsonObject(trimmed)
 }
 
 /**

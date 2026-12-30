@@ -213,6 +213,23 @@ describe('createLlmClient — the response', () => {
     await expect(client(fetchImpl).complete('s', 'u')).rejects.toThrow(/no message content/)
   })
 
+  it('includes finish_reason when the answer budget is exhausted', async () => {
+    const fetchImpl = (() =>
+      Promise.resolve(
+        ok({
+          choices: [
+            {
+              finish_reason: 'length',
+              message: { reasoning_content: 'thinking but no final answer' },
+            },
+          ],
+        }),
+      )) as LlmFetch
+    await expect(client(fetchImpl).complete('s', 'u')).rejects.toThrow(
+      /no message content.*finish_reason=length.*reasoning_content present/,
+    )
+  })
+
   it('surfaces an endpoint error carried inside a 200', async () => {
     const fetchImpl = (() =>
       Promise.resolve(ok({ error: { message: 'insufficient balance' } }))) as LlmFetch

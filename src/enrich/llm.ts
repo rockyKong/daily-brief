@@ -58,7 +58,10 @@ export function chatUrl(baseUrl: string): string {
 }
 
 interface ChatResponse {
-  choices?: { message?: { content?: unknown } }[]
+  choices?: {
+    finish_reason?: string
+    message?: { content?: unknown; reasoning_content?: unknown }
+  }[]
   usage?: { prompt_tokens?: number; completion_tokens?: number }
   error?: { message?: string }
 }
@@ -152,9 +155,19 @@ export function createLlmClient(options: LlmClientOptions): LlmClient {
         throw new LlmError('endpoint returned a non-JSON body')
       }
       if (parsed.error?.message) throw new LlmError(`endpoint error: ${parsed.error.message}`)
-      const content = parsed.choices?.[0]?.message?.content
+      const choice = parsed.choices?.[0]
+      const content = choice?.message?.content
       if (typeof content !== 'string' || content.trim() === '') {
-        throw new LlmError('endpoint returned no message content')
+        const details = [
+          choice?.finish_reason ? `finish_reason=${choice.finish_reason}` : '',
+          typeof choice?.message?.reasoning_content === 'string' &&
+          choice.message.reasoning_content.trim() !== ''
+            ? 'reasoning_content present but no final content'
+            : '',
+        ]
+          .filter(Boolean)
+          .join('; ')
+        throw new LlmError(`endpoint returned no message content${details ? ` (${details})` : ''}`)
       }
       const usage =
         parsed.usage &&

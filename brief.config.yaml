@@ -122,7 +122,8 @@ sources:
     weight: 1.0
     sourceScore: 96
     retries: 2
-    params: { createdWithinDays: 7, minStars: 100, limit: 30, includeTrending: true }
+    # Trending 网页榜会把单日刷星的低信息清单仓库顶上来；只保留可按 star 排序的 Search 结果。
+    params: { createdWithinDays: 7, minStars: 100, limit: 30, includeTrending: false }
 
   # Uncomment for a language-agnostic trending row (wider surface, more noise).
   # - name: gh-trending-any
@@ -525,6 +526,7 @@ sources:
 
   - name: meituan-tech
     type: rss
+    enabled: false # 该 feed 不提供逐条发布时间，会在每期邮件产生无法修复的健康告警
     weight: 1.2
     params: { url: https://tech.meituan.com/feed/ }
 
@@ -1144,7 +1146,7 @@ llm:
     model: deepseek-v4-flash # LLM_MODEL 可覆盖
     apiKeyRef: LLM_API_KEY # 写的是 secret 的「名字」，与 recipients.secretRef 同一约定
     temperature: 0 # 同样的输入永远给同样的输出，便于 --re-enrich 比对
-    maxOutputTokens: 500
+    maxOutputTokens: 1200
     timeoutMs: 30000
     concurrency: 4 # LLM_CONCURRENCY 可覆盖；限流是密钥的属性，不是代码的属性
     retries: 2 # 只对 429 / 5xx / 超时重试；401 之类重试三遍只是白等
@@ -1205,7 +1207,7 @@ llm:
     lobsters: { summarize: true, fetchFullText: false } # excerpt 只有一个 "Comments"
     hn-front: { summarize: true, fetchFullText: false } # excerpt 是 points / comments
     infoq-cn: { summarize: true, fetchFullText: false } # excerpt 是「点击查看原文」
-    gh-trending: { summarize: false } # repo description 已经是一句话摘要
+    gh-trending: { summarize: true, fetchFullText: false } # 仓库名保留原文，描述仍需翻译成中文
     cisa-advisories: { summarize: false } # 结构化公告，改写只会丢掉编号和版本范围
 
   # 质量闸，与上面的开关正交：开关回答「这类内容值不值得花钱」，

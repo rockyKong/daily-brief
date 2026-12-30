@@ -112,6 +112,19 @@ describe('parseModelJson', () => {
   it('gives up on prose', () => {
     expect(parseModelJson('抱歉，我无法完成这个请求。')).toBeNull()
   })
+
+  it('recovers complete scalar fields from truncated JSON', () => {
+    const raw = '{"title":"中文标题","summary":"摘要在输出上限处被截断'
+    expect(parseModelJson(raw)).toMatchObject({
+      title: '中文标题',
+      summary: '摘要在输出上限处被截断',
+    })
+  })
+
+  it('decodes escaped quotes in a truncated JSON string', () => {
+    const raw = '{"summary":"模型提到 \\"AI\\" 能力，但内容未完'
+    expect(parseModelJson(raw)?.summary).toBe('模型提到 "AI" 能力，但内容未完')
+  })
 })
 
 describe('sanitizeResponse — the whole-answer path', () => {
@@ -154,5 +167,15 @@ describe('sanitizeResponse — the whole-answer path', () => {
     const clean = sanitizeResponse(raw, 180)!
     expect(clean.summary).not.toContain('http')
     expect(clean.takeaways[0]).toBe('领奖')
+  })
+
+  it('does not leak raw JSON syntax when output is truncated', () => {
+    const raw =
+      '{"title":"亚历山大·王言论上热搜","summary":"该条目只有标题，没有正文细节","takeaways":["话题称他批评'
+    const clean = sanitizeResponse(raw, 180)!
+    expect(clean.title).toBe('亚历山大·王言论上热搜')
+    expect(clean.summary).toBe('该条目只有标题，没有正文细节')
+    expect(clean.summary).not.toContain('{"')
+    expect(clean.summary).not.toContain('"takeaways"')
   })
 })
