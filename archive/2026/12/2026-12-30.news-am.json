@@ -2,321 +2,540 @@
   "date": "2026-12-30",
   "slot": "news-am",
   "scheduleId": "news-am",
-  "generatedAt": "2026-12-30T12:05:53.695Z",
-  "configHash": "c8faa0ea8415",
+  "generatedAt": "2026-12-30T13:05:11.524Z",
+  "configHash": "c1b23bad979b",
   "timezone": "Asia/Shanghai",
   "lookbackHours": 24,
   "itemCount": 30,
   "items": [
     {
-      "id": "af129f99f54b090f",
-      "title": "特朗普下令空襲古巴：古巴民眾如何看待美國的軍事行動？",
-      "url": "https://www.bbc.com/zhongwen/articles/cw077z4n8kgvo/trad?at_medium=RSS&at_campaign=rss",
+      "id": "afe63be6d27737d7",
+      "title": "“极度失望”还是“充满期待”：美国民众如何看待轰炸古巴？",
+      "url": "https://www.bbc.com/zhongwen/articles/ck4ggpy2zp71o/trad?at_medium=RSS&at_campaign=rss",
       "source": "bbc-zhongwen",
-      "publishedAt": "2026-12-30T09:42:54.000Z",
-      "excerpt": "美國週一（28日）對古巴發動空襲，最新衛星影像顯示，首都哈瓦那港內的造船廠受損。",
+      "publishedAt": "2026-12-30T10:13:04.000Z",
+      "excerpt": "部分美國民眾歡迎這次軍事行動，但也有人擔心，美國可能因此捲入另一場衝突。",
       "section": "news",
-      "rankScore": 0.792335
+      "rankScore": 0.782625,
+      "summary": "部分美国民众欢迎此次军事行动，但也有人担心美国可能因此卷入另一场冲突。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "3-zh-evidence",
+        "inputKind": "excerpt"
+      }
     },
     {
-      "id": "d426b377e43f55a2",
-      "title": "《沙丘：第三部》如期登陆中国 首映礼因达赖喇嘛争议取消",
-      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261230-%E6%B2%99%E4%B8%98-%E7%AC%AC%E4%B8%89%E9%83%A8-%E5%A6%82%E6%9C%9F%E7%99%BB%E9%99%86%E4%B8%AD%E5%9B%BD-%E9%A6%96%E6%98%A0%E7%A4%BC%E5%9B%A0%E8%BE%BE%E8%B5%96%E5%96%87%E5%98%9B%E4%BA%89%E8%AE%AE%E5%8F%96%E6%B6%88",
+      "id": "7e11452993a9d5ea",
+      "title": "谭秦东去世：鸿茅药酒旧案再引中国网民悼念与反思",
+      "url": "https://www.bbc.com/zhongwen/articles/c6y883zynr5lo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-30T09:24:05.000Z",
+      "excerpt": "譚秦東離世引起中國社會廣泛關注，不少人感到婉惜，網民亦湧入曾涉事的鴻茅藥酒的電商平台評論區留言，當年警方跨省抓捕一事再次被重新討論。",
+      "section": "news",
+      "rankScore": 0.766297,
+      "summary": "谭秦东离世引发广泛关注与惋惜，网民涌入鸿茅药酒电商评论区留言，警方当年跨省抓捕一事再被讨论。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "3-zh-evidence",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "8ed234707c2c1d12",
+      "title": "美国突袭委内瑞拉的经验为何难以沿用到古巴？",
+      "url": "https://www.bbc.com/zhongwen/articles/cqx22g63dpl4o/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-30T08:37:24.000Z",
+      "excerpt": "美國向古巴開火，引發委內瑞拉似曾相識感。但古巴缺乏合適替代領導人、體制高度凝聚且反對派難以整合等，白宮因此難以複製對委內瑞拉的行動。",
+      "section": "news",
+      "rankScore": 0.750736,
+      "summary": "美国向古巴开火，引发与委内瑞拉局势相似之感；但古巴缺乏合适的替代领导人、体制高度凝聚、反对派难以整合，白宫难以复制对委内瑞拉的突袭行动。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "3-zh-evidence",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "f09389b91ac315d6",
+      "title": "法国总理称遭遇前所未有网络攻击浪潮，加速强化政府网络安全防护",
+      "url": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261230-%E6%B3%95%E5%9B%BD%E6%80%BB%E7%90%86%E7%A7%B0%E9%81%AD%E9%81%87%E5%89%8D%E6%89%80%E6%9C%AA%E6%9C%89%E7%BD%91%E7%BB%9C%E6%94%BB%E5%87%BB%E6%B5%AA%E6%BD%AE-%E5%8A%A0%E9%80%9F%E5%BC%BA%E5%8C%96%E6%94%BF%E5%BA%9C%E8%B5%84%E5%AE%89%E9%98%B2%E6%8A%A4",
       "source": "rfi-zh",
-      "publishedAt": "2026-12-30T11:52:13.000Z",
+      "publishedAt": "2026-12-30T12:22:32.000Z",
       "author": "娜塔莎",
-      "excerpt": "美国科幻大片《沙丘：第三部》将于周四起在中国上映。尽管电影早前因涉及西藏精神领袖达赖喇嘛的争议，取消原定举行的中国首映礼，但官方资料显示，影片仍会按计划登陆中国院线。",
+      "excerpt": "法国总理勒科尔努（Sébastien Lecornu）周三表示，法国正面对一波“规模及强度前所未有”的网络攻击浪潮，并承诺加快强化政府资讯系统安全。",
       "section": "news",
-      "rankScore": 0.6962
+      "rankScore": 0.68815,
+      "summary": "法国总理勒科尔努表示，法国正面临规模和强度前所未有的网络攻击浪潮，承诺加快强化政府信息系统安全。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "3-zh-evidence",
+        "inputKind": "excerpt"
+      }
     },
     {
-      "id": "42604334cdd08467",
-      "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+      "id": "4223d2c8cf066666",
+      "title": "朱迪·丹奇致敬“非凡的”收养权活动人士菲洛梅娜·李",
+      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
       "source": "bbc-world",
-      "publishedAt": "2026-12-30T11:56:25.000Z",
-      "excerpt": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+      "publishedAt": "2026-12-30T13:03:45.000Z",
+      "excerpt": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
       "section": "news",
-      "rankScore": 0.62763
+      "rankScore": 0.629639,
+      "summary": "她寻找被迫送养的儿子，启发了奥斯卡提名影片《菲洛梅娜》，并推动了现实改变。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "3-zh-evidence",
+        "inputKind": "excerpt"
+      }
     },
     {
-      "id": "38123ac17730398e",
-      "title": "习近平党内清洗给中国带来日益严重的风险",
-      "url": "https://cn.nytimes.com/opinion/20261230/china-purges-xi-jinping/?utm_source=RSS",
+      "id": "2c5c6af79ba616dd",
+      "title": "梁杰财遇害后，网络对立被放大，社区裂痕再度显现",
+      "url": "https://cn.nytimes.com/usa/20261230/subway-killing-response-online-in-person/?utm_source=RSS",
       "source": "nyt-cn",
-      "publishedAt": "2026-12-30T04:02:45.000Z",
-      "author": "JULIAN GEWIRTZ",
-      "excerpt": "清洗行动扼杀了基层官员的独立思考和主动性。习近平所灌输的恐惧文化也使潜在的继任者难以建立在他卸任后有效执政所需的地位和人脉。 Maxim Shemetov/Reuters",
+      "publishedAt": "2026-12-30T03:16:59.000Z",
+      "author": "TROY CLOSSON,SANTUL NERKAR",
+      "excerpt": "梁杰财的遇害在纽约及网络上点燃了围绕种族的充满恶意的讨论，也撕开了美国黑人与亚裔社区之间的裂痕。这两个社区有着悠久的团结历史，但也有着持续数十年的摩擦史。 Ahmed Gaber for The New York Times 中国移民梁杰财遇害引发了大量同情，但也引来恶意评论。",
       "section": "news",
-      "rankScore": 0.622372
+      "rankScore": 0.59027,
+      "summary": "中国移民梁杰财在纽约遇害引发同情，也招来恶意评论，网络上围绕种族的恶意讨论升温，再度揭开美国黑人与亚裔社区长期存在的裂痕。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "3-zh-evidence",
+        "inputKind": "excerpt"
+      }
     },
     {
-      "id": "7665dfe8a9138f0a",
-      "title": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
-      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-      "source": "guardian-world",
-      "publishedAt": "2026-12-30T11:49:05.000Z",
-      "author": "Taz Ali",
-      "excerpt": "US president gave no more details of talks as he hosted Latin American leaders and suggested Cuba’s weapons could have come from Iran US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to…",
-      "section": "news",
-      "rankScore": 0.556264
-    },
-    {
-      "id": "3704e56e3b9da6f5",
-      "title": "Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group",
-      "url": "https://www.aljazeera.com/news/2026/12/30/iraq-says-progress-made-in-al-zaidis-talks-with-iran-aligned-armed-group?traffic_source=rss",
-      "source": "aljazeera",
-      "publishedAt": "2026-12-30T11:28:25.000Z",
-      "excerpt": "Kataib Hezbollah reports 'positive outcomes' but has not agreed to disarm, as Baghdad targets June 30 deadline.",
-      "section": "news",
-      "rankScore": 0.551672
-    },
-    {
-      "id": "9e498643f9baff28",
-      "title": "Behind Trump’s Western Hemisphere Power Play",
-      "url": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
+      "id": "b348032ea65593fa",
+      "title": "俄罗斯在停火前数小时再次袭击乌克兰城市",
+      "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-cease-fire.html",
       "source": "nyt-world",
-      "publishedAt": "2026-12-30T11:25:56.000Z",
-      "author": "David E. Sanger, Alexandra Ostasiewicz, Coleman Lowndes and Shawn Paik",
-      "excerpt": "The Monroe Doctrine once aimed to keep European powers out of the Americas. David E. Sanger, our White House and national security correspondent, explains how President Trump’s “Donroe Doctrine” expands that rationale to justify U.S. military action in Cuba and elsewhere.",
+      "publishedAt": "2026-12-30T13:02:17.000Z",
+      "author": "Kim Barker and Oleksandra Mykolyshyn",
+      "excerpt": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
       "section": "news",
-      "rankScore": 0.55112
+      "rankScore": 0.559354,
+      "summary": "乌克兰至少九个地区报告出现大规模停电，俄罗斯试图通过切断供暖和电力来瓦解城市的运转。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "3-zh-evidence",
+        "inputKind": "excerpt"
+      }
     },
     {
-      "id": "00a6791386a1506f",
-      "title": "British indie films miss out on £1bn cinema revival",
-      "url": "https://www.ft.com/content/e2ae6b2b-227f-4280-964f-a90ed652b7c6",
-      "source": "ft-world",
-      "publishedAt": "2026-12-30T12:00:03.000Z",
-      "excerpt": "Independent British releases, including Rose of Nevada and I Swear, made up just 6.8% of the UK box office",
+      "id": "6ab2cdd88365253f",
+      "title": "报告：2027年或成“机器之年”，英国人就业岗位将减少",
+      "url": "https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-30T12:53:38.000Z",
+      "excerpt": "Rising costs, inflation and the advance of AI mark 2027 as a challenging year for UK households and workers.",
       "section": "news",
-      "rankScore": 0.488863
+      "rankScore": 0.557431,
+      "summary": "报告称，成本上升、通胀加剧与人工智能进步将使2027年成为英国家庭和劳动者充满挑战的一年。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "3-zh-evidence",
+        "inputKind": "excerpt"
+      }
     },
     {
-      "id": "0454be077ff2bad5",
-      "title": "In 2026, filmmaking turned to the artifice of storytelling",
-      "url": "https://www.npr.org/2026/12/30/nx-s1-6095111/2026-in-review-you-can-see-everything-reality-tv-movies-digger",
+      "id": "5fefbd7aa422ad40",
+      "title": "格拉斯哥警方调查一名女子在抗议美国袭击古巴活动中的遇袭事件",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/30/glasgow-police-investigate-assault-woman-protest-us-attack-on-cuba",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-30T12:45:42.000Z",
+      "author": "Patrick Greenfield",
+      "excerpt": "Scuffles broke out in Glasgow between pro-Cuba demonstrators and masked counter-protesters after US strikes on Havana Police are investigating the suspected assault of a woman in Glasgow following disorder during protests over the US’s attack on Cuba.",
+      "section": "news",
+      "rankScore": 0.555668,
+      "summary": "在美国袭击古巴引发的抗议活动中，亲古巴示威者与蒙面反抗议者在格拉斯哥爆发冲突，警方正调查一起女子涉嫌遭袭事件。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "3-zh-evidence",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "96e80a4a86f59aa2",
+      "title": "议员质疑古巴的无人机威胁，以及特朗普的华盛顿项目",
+      "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
       "source": "npr-news",
-      "publishedAt": "2026-12-30T12:00:00.000Z",
-      "author": "Aisha Harris",
-      "excerpt": "As reality and fiction blended with the proliferation of AI, storytellers went meta: Reality TV stars broke the fourth wall. Nathan Fielder went behind the scenes. Digger tricked us all.",
+      "publishedAt": "2026-12-30T12:46:19.000Z",
+      "author": "Brittney Melton",
+      "excerpt": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C.",
       "section": "news",
-      "rankScore": 0.488854
+      "rankScore": 0.48633,
+      "summary": "议员质疑古巴是否对美国构成迫在眉睫的威胁；一项诉讼可能阻止联邦政府批准特朗普在华盛顿的建设项目。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "3-zh-evidence",
+        "inputKind": "excerpt"
+      }
     },
     {
-      "id": "19783efbd8083442",
-      "title": "The Year in Photos",
-      "url": "https://www.nytimes.com/2026/12/30/briefing/the-year-in-photos.html",
+      "id": "3b89ecb26038590e",
+      "title": "德国指责俄罗斯策划针对关键国防供应商的未遂纵火袭击",
+      "url": "https://www.ft.com/content/057767b7-7e3d-4bc8-ad5b-579c58d4658d?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-30T11:51:18.000Z",
+      "excerpt": "Prosecutors say Moscow instructed two Latvian citizens to place explosives near a drone components manufacturer earlier this month",
+      "section": "news",
+      "rankScore": 0.475632,
+      "summary": "检察官称，莫斯科指示两名拉脱维亚公民本月早些时候在一家无人机零部件制造商附近放置爆炸物。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "3-zh-evidence",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "2e998f98a1403532",
+      "title": "AI 风险真实存在，即使特朗普不作为，美国也能采取行动",
+      "url": "https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html",
       "source": "nyt-home",
-      "publishedAt": "2026-12-30T11:37:21.000Z",
-      "author": "Evan Gorelick and Brent Lewis",
-      "excerpt": "We look back on some of the best images captured by Times photojournalists.",
+      "publishedAt": "2026-12-30T11:36:22.000Z",
+      "author": "The Editorial Board",
+      "excerpt": "What the country learns in California can lay the groundwork for the bipartisan congressional action that America and the world need.",
       "section": "news",
-      "rankScore": 0.48445
+      "rankScore": 0.472728,
+      "summary": "加州的做法可奠定基础，推动国会两党采取美国乃至世界所需的行动，应对人工智能风险。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "3-zh-evidence",
+        "inputKind": "excerpt"
+      }
     },
     {
-      "id": "87ee7a50eb23fc93",
-      "title": "Cover Story newsletter: Reflecting on a year of covers",
-      "url": "https://www.economist.com/the-world-this-week/2026/12/30/cover-story-newsletter-reflecting-on-a-year-of-covers",
-      "source": "economist-week",
-      "publishedAt": "2026-12-30T11:09:23.000Z",
-      "excerpt": "Ben Shmulevitch, our cover art director, looks back on the most memorable cover designs of 2026",
-      "section": "news",
-      "rankScore": 0.479012
-    },
-    {
-      "id": "812a19dc4a7c7d24",
-      "title": "曼谷无人机表演迎新年- 精彩图片",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nV0tpdVdmM1BWVzVXVDU0Vi1DZVI4UEo1T2xmTnl0ZjR2WjVaaFpjZS1EdDN4b2tQSnJ3MDhmU2dTS25IUXZEcmpOMEZsRW5ORWZOaS01RzQwZmI2aG5fMEdQRQ?oc=5",
-      "source": "gn-world-zh",
-      "publishedAt": "2026-12-30T09:38:00.000Z",
-      "excerpt": "曼谷无人机表演迎新年- 精彩图片 东南网 曼谷无人机表演迎新年 新华网 东冲有料到：6,000泰铢去连锁咖啡店倒数，值吗？｜即时新闻｜缤FUN星网｜on.cc东网 on.cc東網 泰国新年假期旅游收入预计超200亿泰铢 东盟头条 曼谷ICONSIAM跨年无人机秀取消 官方道歉 Vision Thai 看見泰國",
-      "section": "news",
-      "rankScore": 0.395351
-    },
-    {
-      "id": "669bdf939b476e02",
-      "title": "国务院任免国家工作人员",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757404.shtml",
+      "id": "d6026378822a37de",
+      "title": "云南大理通报女孩在精神病专科医院住院期间被猥亵事件",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757406.shtml",
       "source": "chinanews-import",
-      "publishedAt": "2026-12-30T09:21:52.000Z",
-      "excerpt": "中新网12月30日电 据人力资源和社会保障部网站消息，12月30日，国务院任免国家工作人员。",
+      "publishedAt": "2026-12-30T09:32:46.000Z",
+      "excerpt": "中新网12月30日电 据“大理发布”微信公众号消息，12月30日，大理州联合调查组发布情况通报，具体内容如下：",
       "section": "cn-news",
-      "rankScore": 0.785324
+      "rankScore": 0.769192,
+      "summary": "云南大理州联合调查组12月30日发布情况通报，回应一名女孩在精神病专科医院住院期间被猥亵一事。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "3-zh-evidence",
+        "inputKind": "excerpt"
+      }
     },
     {
-      "id": "915c229f41d70d3a",
-      "title": "受权发布丨中华人民共和国国务院令 第855号",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757493.shtml",
+      "id": "9dffe7096d0c46a3",
+      "title": "报告称比利时与智利联合申办《海洋生物多样性协定》秘书处与协定制度设计不相容",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757515.shtml",
       "source": "chinanews-china",
-      "publishedAt": "2026-12-30T11:54:29.000Z",
-      "excerpt": "新华社北京12月30日电",
+      "publishedAt": "2026-12-30T12:56:39.000Z",
+      "excerpt": "中新社北京12月30日电 中国南海研究院、华阳海洋研究中心12月30日线上发布《比利时和智利关于申办〈海洋生物多样性协定〉秘书处的联合提议：法律评估》研究报告。报告认为，按比利时和智利联合申办方案，秘书处事实上被两国拆分，产生等同于“分设式秘书处”的效果，与协定确立的单一秘书处和单一东道国框架不符。",
       "section": "cn-news",
-      "rankScore": 0.766513
+      "rankScore": 0.76739,
+      "summary": "中国南海研究院与华阳海洋研究中心发布报告认为，比利时和智利联合申办《海洋生物多样性协定》秘书处会将秘书处事实上拆分，与协定单一秘书处和单一东道国框架不符。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "3-zh-evidence",
+        "inputKind": "excerpt"
+      }
     },
     {
-      "id": "e7612ee604e85c12",
-      "title": "内陆开放，浙江金华向世界“要空间”",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757482.shtml",
+      "id": "fdaf5211fbed0b9a",
+      "title": "（年终特稿）年内金价大起大落，短期承压与长期配置价值并存",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757514.shtml",
       "source": "chinanews-finance",
-      "publishedAt": "2026-12-30T11:58:10.000Z",
-      "excerpt": "中新网金华12月30日电(董易鑫)一列列中欧班列从浙江金华出发，连通亚欧大陆；一批批金华籍侨商扎根非洲，将生意延伸至产业园区建设；越来越多海外客商走进义乌、兰溪、武义等地，在采购的同时，也把全球资源带进中国……",
+      "publishedAt": "2026-12-30T12:54:47.000Z",
+      "excerpt": "中新社北京12月30日电 (陶思阅)今年黄金价格走势可谓跌宕起伏。回顾年初，国际现货黄金价格一路上行，一度突破每盎司5500美元，刷新历史高点；随后金价开始震荡走低，11月曾跌破每盎司3500美元。",
       "section": "cn-news",
-      "rankScore": 0.628068
+      "rankScore": 0.627398,
+      "summary": "今年国际现货黄金价格年初一度突破每盎司5500美元、刷新历史高点，随后震荡走低，11月曾跌破每盎司3500美元。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "3-zh-evidence",
+        "inputKind": "excerpt"
+      }
     },
     {
-      "id": "b7373a30c9419f8c",
-      "title": "上海发布促进商业不动产REITs高质量发展行动方案（2027—2030年）",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBSeUlFb016UThBLWUzT1lRVXEwN0dFdjl2MzdyVnAyVE5KVUhrLTl5WFUySGM4ckpCNXFFTTNBQVVNU2FmQ2VITHBfUFh0TmlQQ09QdXoyaEs?oc=5",
+      "id": "8c0e5a7e1d10e15f",
+      "title": "深度智耀在浦东发布AI原生组织基础设施",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SS0FRUV9kRVVSd01GS1VqN0E5VWtpMXZVdndXckRwaUFIVmVERzNad2YyUlVHZGtmUTdnWUstcEVKelNuckhrZkpUM3ZnT1I4UUNhcHVKcDZNT1RsRG56NQ?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-30T12:06:01.000Z",
+      "excerpt": "深度智耀在浦东发布AI原生组织基础设施",
+      "section": "cn-news",
+      "rankScore": 0.615206,
+      "summary": "深度智耀在浦东发布AI原生组织基础设施。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "3-zh-evidence",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "1523503edc33d651",
+      "title": "行云科技战略投资Video Rebirth，双方将在推理算力及模型服务领域合作",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81dkJzalZFaXNXckotZGlDR1BlRl9NM2hqNXdvRnpzanhPVjNUX011VnBMbDFwb3VoQVVPVDNkSFVURVdtdU1yV1hJM21tS05PN19ZNjA3aFA?oc=5",
       "source": "jiemian",
       "publishedAt": "2026-12-30T11:50:23.000Z",
-      "excerpt": "上海发布促进商业不动产REITs高质量发展行动方案（2027—2030年） Jiemian.com",
+      "excerpt": "行云科技战略投资Video Rebirth，双方将在推理算力及模型服务领域合作 Jiemian.com",
       "section": "cn-news",
-      "rankScore": 0.626122
+      "rankScore": 0.611298,
+      "summary": "行云科技战略投资Video Rebirth，双方将在推理算力及模型服务领域展开合作。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "3-zh-evidence",
+        "inputKind": "excerpt"
+      }
     },
     {
-      "id": "9076459b7bdd48c0",
-      "title": "澎湃评论年终策划︱正因为有了AI，才让我们重新认识了生命的壮丽",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jV1FSOXVfeTlJSkMxaEp2SWN6NldtSVZGVjgyZm05dFFwWXQwTG9ZclZ3WUROc3pWUFJyd2xSWUFJaFItWXkxYVlQaUxsaTNlUktubnJnLUFsMVVQM1JpMA?oc=5",
-      "source": "thepaper",
-      "publishedAt": "2026-12-30T11:08:52.000Z",
-      "excerpt": "澎湃评论年终策划︱正因为有了AI，才让我们重新认识了生命的壮丽",
-      "section": "cn-news",
-      "rankScore": 0.615743
-    },
-    {
-      "id": "7880d869887b9dc2",
-      "title": "深圳市龙岗区劳动人事争议仲裁委员会公告（深圳金雅福黄金珠宝科技有限公司",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54X2Z6RFRvNXpGczA5YVBETkRIVl9YV1RSXzRzOTZENjVVckZxQXNZY2JKeVQ5bXZFdkFRTDB3a0hLZDg3YXpITXc0WGl0WHdyMHhRYng4RHhXWjFSVFBsYUU2cnpYb1JDNDFKVzNGQ0o?oc=5",
+      "id": "450cd84df5738fc1",
+      "title": "公安部交通管理局发布元旦交通安全预警",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR1VjRl8xMTY3dUtWd3RfLTZEU2NFenRuSnR6M0EwbmJ3Y0V1WW11a2VSSVZJTU9ITEg1c0dmR3Z0eEF1eUxIV002UFpObkNfNmtCdTVwUWxGRldUSXowT0xfYzdWV1RTNm5Dd29yX1VtZThnWkpZRXRIbnctNXNNR2dRX1NmQV95Y2N6MHRsOTlGWnRELWZBNmhR?oc=5",
       "source": "gn-nation-zh",
-      "publishedAt": "2026-12-30T11:06:19.000Z",
-      "excerpt": "深圳市龙岗区劳动人事争议仲裁委员会公告（深圳金雅福黄金珠宝科技有限公司 龙岗政府在线",
+      "publishedAt": "2026-12-30T12:37:37.000Z",
+      "excerpt": "公安部交通管理局发出元旦交通安全预警 新华网客户端 元旦假期河南高速出行提示发布 新浪网 假期旅游探亲增多 公安部交通管理局发布元旦交通安全预警 中国日报网 满足群众跨年夜出行需求 12月31日青岛地铁延时运营 凤凰网青岛 节前午后车流渐起 江苏发布2027年元旦国省道路网出行指南 央视网",
       "section": "cn-news",
-      "rankScore": 0.54676
+      "rankScore": 0.553872,
+      "summary": "公安部交通管理局发布元旦交通安全预警，多地配套发布高速公路和国省道路网出行提示，并延长地铁运营时间。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "3-zh-evidence",
+        "inputKind": "excerpt"
+      }
     },
     {
-      "id": "352e2b9875fbda7c",
-      "title": "美國攻擊古巴 北京在聯合國呼籲美回到對話協商",
-      "url": "https://www.cna.com.tw/news/acn/202612300265.aspx",
+      "id": "f7ab84d793f99658",
+      "title": "统促党举办“一国两制”论坛 陆委会：帮派化运作盼解散案早日审结",
+      "url": "https://www.cna.com.tw/news/acn/202612300290.aspx",
       "source": "cna-zh",
-      "publishedAt": "2026-12-30T10:24:56.000Z",
-      "excerpt": "（中央社台北30日電）美國對古巴發動打擊後，聯合國安全理事會當地時間29日召開緊急會議。中國外交部發言人毛寧今天表示，中方代表在會上闡述立場，敦促美方正視國際社會的強烈呼聲，回到對話協商的正確軌道上。",
+      "publishedAt": "2026-12-30T11:33:50.000Z",
+      "excerpt": "（中央社記者廖文綺台北30日電）統促黨在台北舉辦「和平統一、一國兩制」論壇，有32名具幫派背景者與會。陸委會表示，統促黨長期以幫派化方式運作，非單純從事一般政黨活動；內政部已向憲法法庭聲請解散統促黨，盼能早日有結果。",
       "section": "cn-news",
-      "rankScore": 0.537564
+      "rankScore": 0.539698,
+      "summary": "统促党在台北举办“和平统一、一国两制”论坛，32名具帮派背景者与会；陆委会称该党长期帮派化运作，内政部已向宪法法庭声请解散，盼早日审结。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "3-zh-evidence",
+        "inputKind": "excerpt"
+      }
     },
     {
-      "id": "5c4e0f3e65625e09",
-      "title": "China and Japan locked in stand-off over Osaka, Chongqing consular appointments",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3379843/china-and-japan-locked-stand-over-osaka-chongqing-consular-appointments",
+      "id": "46a526136e34a0c8",
+      "title": "从旅游到“Chinamaxxing”，这是中国软实力的高光时刻吗？",
+      "url": "https://www.scmp.com/news/china/politics/article/3379789/tourism-chinamaxxing-very-chinese-time-soft-power",
       "source": "scmp-china",
-      "publishedAt": "2026-12-30T11:52:14.000Z",
-      "author": "Fan Chen",
-      "excerpt": "China and Japan have been locked in a log-jam over replacing key consuls in major cities amid persisting tensions. Beijing said on Wednesday that it was in talks with Tokyo over approving its new consul general in Osaka, Japan’s second-biggest economic centre.",
+      "publishedAt": "2026-12-30T12:30:15.000Z",
+      "author": "Caroline Lin",
+      "excerpt": "From tourism and shopping to the “Chinamaxxing” trend, a shift in how the world sees, experiences and even imitates life in China has been charted on social media in 2026.",
       "section": "cn-news",
-      "rankScore": 0.487344
+      "rankScore": 0.483206,
+      "summary": "社交媒体记录显示，2026年从旅游购物到“Chinamaxxing”潮流，世界看待、体验乃至模仿中国生活的方式正在转变。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "3-zh-evidence",
+        "inputKind": "excerpt"
+      }
     },
     {
-      "id": "cd74fb0a6fa3a1bc",
-      "title": "摩尔线程发布十余款智算产品 开发者规模突破百万",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBsTWI1X3JacW03UDNrSWFYa09ENFVVdWsxVzVucXo1c3h4Ql9mUV9BOFdvNGFhSGdma2hkV1JwbjlBYkw0U1lRSEZwU21PdUxqUzFwMjJYaUQ4Yk5taXdrdm0xMFpPS2RWWW55d18tYmtZVDVlQmd2d2NTU28?oc=5",
+      "id": "6f5a11d7ecc29ef0",
+      "title": "以系统观念推动抽水蓄能科学布局，更好支撑新型电力系统建设——《关于进一步推动抽水蓄能高质量发展的指导意见》解读",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yVkx1SlFYS081aUE0eHZfV2ppb3BoNmZNc25TS25PR1Y2eFQ2SFBBTkV2dWxRUXd3NDR3UXVHcFJvdnBfQUtNQjJDOHBNMzFmM2RLMHBfbUVwZkpzQzJIWEI5WXVMc1pLaXFuUlpNU1c?oc=5",
       "source": "gn-business-zh",
-      "publishedAt": "2026-12-30T08:57:08.000Z",
-      "excerpt": "摩尔线程发布十余款智算产品 开发者规模突破百万 新华网 国产GPU加速攻坚AI训练 新浪网 96GB 显存！摩尔线程发布新游戏显卡，但瞄准的还是 AI 爱范儿 从一片全国产晶圆到十万卡集群，国产GPU还要闯几关？ 搜狐网 摩尔线程发布S6000 GPU与C256超节点，并展出首片全国产庐山晶圆 虎嗅网",
+      "publishedAt": "2026-12-30T12:06:16.000Z",
+      "excerpt": "以系统观念推动抽水蓄能科学布局更好支撑新型电力系统建设——《关于进一步推动抽水蓄能高质量发展的指导意见》解读 中国能源新闻网 1.6亿千瓦、1亿千瓦、首台机组投产！我国能源保供“含绿量”持续提升 央视网 国家能源局关于进一步......_7x24快讯_新浪财经 新浪网 国家能源局：加快推动抽水蓄能与各类新型储能技术集成融合发展，支持探索建设抽水蓄能和新型储能一体化项目 36kr 看见发改·2026 | 百万千瓦级“超级充电宝”落子延庆！ 搜狐网",
       "section": "cn-news",
-      "rankScore": 0.453296
+      "rankScore": 0.478542,
+      "summary": "国家能源局发布对《关于进一步推动抽水蓄能高质量发展的指导意见》的解读，强调以系统观念推动抽水蓄能科学布局，更好支撑新型电力系统建设。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "3-zh-evidence",
+        "inputKind": "excerpt"
+      }
     },
     {
-      "id": "52309e00f846b606",
-      "title": "2027年作为赛事过渡年，球迷应该重点关注哪些比赛？ - Sina Sports",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBma3AyeHF6aldEVUFpNFg3emluMGVNQ2UwUHhWMEVWREZ4YkpYbVZISmM2bEtHVV9jWDk4ZElrQ3NUcFBGQk5VUFRjSG1KV3U2S0IxS0RhckdiUktSemFEeVA1UW1YMVRwSXZ1dEJxRHp1Zl94SzJj?oc=5",
+      "id": "f9c6766a151700b8",
+      "title": "2026年黑龙江省“中小学生冰雪周”启动",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YZmg3UmhQY19JbFhwMHhKVkpiYmRPMmxiQWRMQk9DWHl6WDF0ZWRSRWwtWDNMZE9sajdqTFRESUxIQURqUld2Qld2b1Via19VU0tWVUYyR1h3WExTQTk2WjUzRlJGNWtyM1E?oc=5",
       "source": "gnews-cn",
-      "publishedAt": "2026-12-30T10:58:31.000Z",
-      "excerpt": "2027年作为赛事过渡年，球迷应该重点关注哪些比赛？ Sina Sports 年终稿丨2027年，哪些赛事值得我们期待？ 新华网 即便没有奥运会，2027年体育赛程依旧饱满，重点赛事一览来了 搜狐网",
+      "publishedAt": "2026-12-30T11:20:20.000Z",
+      "excerpt": "2026年黑龙江省“中小学生冰雪周”启动 央广网 “蜜都”饶河：200余名中小学生竞技冰雪赛场 点燃冬日校园冰雪运动热潮 搜狐网 踏冰逐梦！安图县举行2026—2027年度青少年冬季上冰雪启动仪式暨速滑比赛 QQ News 冰刀飞驰，冰尜旋转！看虎林“冰超”燃城 黑龙江日报 兰州市中小学生滑雪比赛开赛 凤凰网",
       "section": "cn-news",
-      "rankScore": 0.40877
+      "rankScore": 0.402524,
+      "summary": "2026年黑龙江省“中小学生冰雪周”启动，多地同期举办青少年冰雪赛事，饶河有200余名中小学生上场竞技。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "3-zh-evidence",
+        "inputKind": "excerpt"
+      }
     },
     {
-      "id": "7e9672b6c2aad699",
-      "title": "哈尔滨冰灯艺术游园会迎客 《三羊开泰》等主题景观亮相",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757492.shtml",
+      "id": "1f7d1660e9a35aac",
+      "title": "医养结合进社区，老百姓在家门口就能得到靠谱诊疗",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757521.shtml",
       "source": "chinanews-society",
-      "publishedAt": "2026-12-30T12:02:58.000Z",
-      "excerpt": "中新网哈尔滨12月30日电 (王琳 王佳甜)第53届哈尔滨冰灯艺术游园会以“冰灯筑梦·冰雪寻源”为主题，于30日开园迎客。中国春节临近，《三羊开泰》《扬名富贵》《百事吉祥》等吉祥冰雪景观亮相。",
+      "publishedAt": "2026-12-30T12:39:52.000Z",
+      "excerpt": "国家卫生健康委等七部门近日发布的《基层卫生健康发展“十五五”规划》提出，每个街道要办好一所社区卫生服务中心，让老百姓在家门口就能得到靠谱诊疗。",
       "section": "cn-life",
-      "rankScore": 0.839024
+      "rankScore": 0.831558,
+      "summary": "国家卫生健康委等七部门发布《基层卫生健康发展“十五五”规划》，提出每个街道要办好一所社区卫生服务中心，让群众在家门口就能获得可靠诊疗。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "3-zh-evidence",
+        "inputKind": "excerpt"
+      }
     },
     {
-      "id": "02797ee6bfb9e1fb",
-      "title": "社保基金四季度调仓曝光：加仓32家上市公司，21亿重仓紫金矿业，逆势布局科技股 - 21财经",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUnVsVmw1dnFEWnZGNjJrSHRPLWRfc0J4RWFoa2tfQ3RyUUxhc1Q5TWszT01pMF8wcDQ4c2YyX0xMN1lrUGFTRk9oTTlHUXV4LUQ5RFlCdXhSRkp5Vmg1ZXZHQmc2WmZQMzdjOGpsNVBHZWRxWDdOb0h1ZldMQlRXRzY2S012alQ3bXIyVw?oc=5",
+      "id": "e46f369c04ddf4e6",
+      "title": "减少重复检查，让就医更省心！川藏医保影像云正式上线",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1nTzNxUUg2d25zZmdXb2lNOG1DV2c2OTVUemdRZDdpTEEzZDJVYnZwNzU2NFJZblN4cW85QWtFbUg3cy00dUs0cGZPbEJlUQ?oc=5",
       "source": "gn-minsheng",
-      "publishedAt": "2026-12-30T11:43:51.000Z",
-      "excerpt": "社保基金四季度调仓曝光：加仓32家上市公司，21亿重仓紫金矿业，逆势布局科技股 21财经",
+      "publishedAt": "2026-12-30T12:47:00.000Z",
+      "excerpt": "减少重复检查，让就医更省心！川藏医保影像云正式上线 川观新闻",
       "section": "cn-life",
-      "rankScore": 0.624489
+      "rankScore": 0.625452,
+      "summary": "",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "3-zh-evidence",
+        "inputKind": "excerpt"
+      }
     },
     {
-      "id": "b188b1d85df3f144",
-      "title": "大雾+大风+寒潮 中央气象台三预警齐发→",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNa0ZOXzlyc3JITlFJZExmdjI5VTZzWW1qbjNqMjYxZzgtUE5xN1l5QUNRRmNyUU52aUowYlNQRUZhSXp1R2xUWFZaeFFHM01xZkxrdzZMcXRJOFhYRGFsN0dFVXYxVVVoSDBjbGYzN2ZHVEJNWDVCdWJSbUg?oc=5",
+      "id": "73e027a969924563",
+      "title": "银企直联成AI攻击新突破口，深圳金融局发文预警",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsOEV4cDl2dkZkdnF5ejEtcnBBZ2lWUU5iOFBsQTE3eDljclAydDY2NjNOakJYQm05YTZCcGtzWjVQM2J5RlF0aXVTTG1vRTNXQld3MnVmN2tSQjl6cDVEZ1J3?oc=5",
       "source": "gn-disaster",
-      "publishedAt": "2026-12-30T11:02:55.000Z",
-      "excerpt": "大雾+大风+寒潮 中央气象台三预警齐发→ 中国日报网",
+      "publishedAt": "2026-12-30T12:23:00.000Z",
+      "excerpt": "银企直联成AI攻击新突破口 深圳金融局发文预警 财新",
       "section": "cn-life",
-      "rankScore": 0.614255
+      "rankScore": 0.619452,
+      "summary": "深圳金融局发文预警，指出银企直联正成为AI攻击的新突破口。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "3-zh-evidence",
+        "inputKind": "excerpt"
+      }
     },
     {
-      "id": "988a08a220c7418c",
-      "title": "香港将简化申请营办低轨卫星牌照审批 支持太空经济发展",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBHeFZ0dUt4WmhvWHBxWkRDQ2RlMDNmQl9fbHJMaVEtRWk5YW5ZeDZYLWYzeV9TT1dxQ0MwdkI5Z05hNE16djJaOEFwemFuVEJXZkdRbmRReTRZWFgxTVlNeVZDdHFKX2hpeDhQU0NURThLQXF6azJ6b1JR?oc=5",
+      "id": "208c54a3d3cd9556",
+      "title": "武汉警备区党委第一书记任职宣布大会召开：孙宏林宣读任职批复，孙志洋任武汉警备区党委第一书记",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zMVFob1NxbnRWZ3JPOHdvMlBvb3V4cjUyekpWQ0FlTnZLTkM1SGkwUEpDQ2R1eE1NUzN5YWlaTEpVTXl1QkljUGJyOFo3MDU1eHhlSVQtaXJpc0xYSkJWQWd0X2V2RjBWd3JXMjM4eGo?oc=5",
       "source": "gn-govcn",
-      "publishedAt": "2026-12-30T10:44:15.000Z",
-      "excerpt": "香港将简化申请营办低轨卫星牌照审批 支持太空经济发展 国务院港澳事务办公室",
+      "publishedAt": "2026-12-30T11:27:00.000Z",
+      "excerpt": "武汉警备区党委第一书记任职宣布大会召开：孙宏林宣读任职批复，孙志洋任武汉警备区党委第一书记 武汉市人民政府",
       "section": "cn-life",
-      "rankScore": 0.541857
+      "rankScore": 0.53818,
+      "summary": "武汉警备区党委第一书记任职宣布大会召开，孙宏林宣读任职批复，孙志洋任武汉警备区党委第一书记。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "3-zh-evidence",
+        "inputKind": "excerpt"
+      }
     },
     {
-      "id": "3aa1995c3374ed4f",
-      "title": "【视频】宝马全球召回约200万辆，车停着也可能起火",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52bnBKNXZpMXRESjhfRHQ0WGVBVlVhaWI1X0xpZXlEOXdla3ZlektyTFBVSUFBM01BbGVwRFJ3WGhLMzlGaDNHbU1iek9yY2lKblNzU1NYcENuaE0?oc=5",
+      "id": "de85b2bd8bb4180d",
+      "title": "沪消保委抽检20款美甲灯全部不符电气安全",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42MkxNOFNYN0c2VTVfekJBempGdDZBZEtqMWg2blVMcWF6MFZaaGhKZXNCVFUxNVFSQXJaT0J5WWlmd3NyWEt1UG8xbU5aOHFkREZzeXFaSjUtX3pYdHg0clNwNXM1dXF1aEd5eXFfb3JSbDA?oc=5",
       "source": "gn-food",
-      "publishedAt": "2026-12-30T11:43:12.000Z",
-      "excerpt": "【视频】宝马全球召回约200万辆，车停着也可能起火 汽车之家",
+      "publishedAt": "2026-12-30T12:41:45.000Z",
+      "excerpt": "沪消保委抽检20款美甲灯全部不符电气安全 新浪网",
       "section": "cn-life",
-      "rankScore": 0.485587
+      "rankScore": 0.485442,
+      "summary": "",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "3-zh-evidence",
+        "inputKind": "excerpt"
+      }
     },
     {
-      "id": "845259f8a79abb55",
-      "title": "癌相关成纤维细胞生态位：肝细胞癌CD8",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GdGFTZHpHVm5GREkwZmROcVZobjNsQTZpbm5qY2dvQkI4Tkd2LU85MHo4SGp3dUQ4cjA3X1VUUFB5Wmd6ZnBKTFFhcG9qVkxSM0FIVWpCanVNUGFCVlpyZEZGbVdlWDZkX3h2OEtR?oc=5",
+      "id": "1f1aeee256026136",
+      "title": "加拿大女博士证实：男性感染病毒后症状往往更重",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxd3RmNVJyMlNiZ0piOXBKWmoxQW5lVm1NSzAyU3NYSVdaWUZ5Tzk2Z3VxMXdqM0RuTzZvUm1BUHFJRFZEbnR6ck10aFViVktV?oc=5",
       "source": "gn-health-zh",
-      "publishedAt": "2026-12-30T10:07:30.000Z",
-      "excerpt": "癌相关成纤维细胞生态位：肝细胞癌CD8 生物通",
+      "publishedAt": "2026-12-30T10:20:51.000Z",
+      "excerpt": "加拿大女博士证实：男性感染病毒后症状往往更重 VanPeople",
       "section": "cn-life",
-      "rankScore": 0.466979
+      "rankScore": 0.458045,
+      "summary": "加拿大一位女博士的研究证实，男性感染病毒后症状往往比女性更重。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "3-zh-evidence",
+        "inputKind": "excerpt"
+      }
     },
     {
-      "id": "a1ba1bdce2adc1b9",
-      "title": "“考公茅”中公教育股价跌至退市边缘，培训热难转业绩红利",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5a1AtZlNMOVdieHlYTHpEbFNENlN3ZzNCdlhDbXpMZWVJN004ZC1IN2UzOURFWG9yckdaZ2dCcTNvOE1OT0R0ZWpKV3lSOGt3WWVjRFh4VVJyUUEyZzc1dWVESjNUUQ?oc=5",
+      "id": "b2223569ec222277",
+      "title": "立德教育：配售新股最后截止日期延长至2027年2月底",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96Z2N5LVpzMEhBNXg1Rl9OM0R5cERuUDAzWHZheEJXN2NIUnhIbU9mMGlYZmZ0Y0RzOHgyd0F4cENWV3FXVmdrcWNqcXR5UDhUcEZpbnBWbXYwMjRiWVZ5U2xmU3htQQ?oc=5",
       "source": "gn-edu",
-      "publishedAt": "2026-12-30T11:43:01.000Z",
-      "excerpt": "“考公茅”中公教育股价跌至退市边缘，培训热难转业绩红利 东方财富",
+      "publishedAt": "2026-12-30T12:28:54.000Z",
+      "excerpt": "立德教育：配售新股最后截止日期延长至2027年2月底 东方财富",
       "section": "cn-life",
-      "rankScore": 0.416187
+      "rankScore": 0.413951,
+      "summary": "立德教育宣布将配售新股的最终截止日期延长至2027年2月底。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "3-zh-evidence",
+        "inputKind": "excerpt"
+      }
     },
     {
-      "id": "51d51577378e1fac",
-      "title": "国产刻蚀再提速！中微公司Nanova ICP设备出货突破2000台",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxbnp3V1o0NDhiUW8wYXhXc2lHVDhwRWZaVVZwV0R0UU5SSURBbWNCMEQ3WlNfelc4YmRaQlFXeDBJbnpMU3UzVHZKZkJ4ekw4UXdVZWFqLWI?oc=5",
+      "id": "8a08499f63839cf6",
+      "title": "研发平均耗时十余年，月之暗面发布Kimi生命科学套件，用AI助力科学家突破研发瓶颈",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9zczFTTXJycnNoYllOLVBhNHNkYTRuLUp2cFk4ME54b3NCQjBROHlLYnR6amRNY3dlMFlTM2lqY2lGUUlROE9Ib3lxSVlFbHdka1pyZWtZblI?oc=5",
       "source": "gn-science-zh",
-      "publishedAt": "2026-12-30T07:06:00.000Z",
-      "excerpt": "国产刻蚀再提速！中微公司Nanova ICP设备出货突破2000台 驱动之家",
+      "publishedAt": "2026-12-30T07:57:00.000Z",
+      "excerpt": "平均耗时10多年！月之暗面发布Kimi生命科学套件 用AI帮科学家破局研发 驱动之家",
       "section": "cn-life",
-      "rankScore": 0.308348
+      "rankScore": 0.307196,
+      "summary": "月之暗面发布Kimi生命科学套件，针对平均耗时十余年的研发流程，用AI帮助科学家提升效率。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "3-zh-evidence",
+        "inputKind": "excerpt"
+      }
     }
   ],
+  "digest": {
+    "text": "美国对古巴动武及能否复制委内瑞拉模式，牵动冲突升级与地区格局；俄乌打击能源设施、欧洲网络安全和纵火指控，显示安全风险正外溢到日常运转。谭秦东去世让鸿茅药酒旧案重回舆论，大理通报医院猥亵事件则关乎弱势者保护和地方问责，值得持续追问。人工智能对就业与治理的冲击已进入报告和立法讨论，金价剧烈波动与基层卫生规划也提示普通人的钱袋子和就医体验正在变化。",
+    "meta": {
+      "by": "llm",
+      "model": "deepseek-v4-flash",
+      "promptVersion": "1",
+      "inputKind": "summaries"
+    }
+  },
   "warnings": [
-    "llm digest: no 导读 this issue — LlmError: HTTP 401"
+    "source \"gn-world-zh\" failed: Error: HTTP 429"
   ]
 }
