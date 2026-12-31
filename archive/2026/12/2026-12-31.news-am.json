@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-31",
+  "slot": "news-am",
+  "scheduleId": "news-am",
+  "generatedAt": "2026-12-31T03:01:51.369Z",
+  "configHash": "e46c1aa41f44",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 5,
+  "items": [
+    {
+      "id": "01d54722e6e05b7d",
+      "title": "间谍美人计？女律师被指在北京授意下接近美国驻华外交官",
+      "url": "https://cn.nytimes.com/china/20261231/china-spying-wilmerhale-lawyer/?utm_source=RSS",
+      "source": "nyt-cn",
+      "publishedAt": "2026-12-31T02:47:41.000Z",
+      "author": "MICHAEL S. SCHMIDT,ADAM GOLDMAN,JULIAN E. BARNES",
+      "excerpt": "知情人士透露，美国司法部在调查美国顶级律所威凯平和而德的一名中国籍律师，认为她受中国情报机构指使，与美国驻北京外交官发展性关系。这名律师于2024年被解雇。 Andrew Mangum for The New York Times 威凯平和而德律师事务所代理全球一些最知名的人物和企业。",
+      "section": "news",
+      "rankScore": 0.765669,
+      "summary": "知情人士透露，美国司法部正在调查威凯平和而德的一名中国籍律师，怀疑她受中国情报机构指使，与美国驻北京外交官发展性关系；她已于2024年被解雇。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "a6debd0cbb7e06e5",
+      "title": "特朗普考虑对伊朗发动新一轮大规模打击",
+      "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-31T02:52:05.000Z",
+      "author": "David E. Sanger, Eric Schmitt and Ronen Bergman",
+      "excerpt": "Administration officials met to discuss options and the Israeli military was on high alert. President Trump has yet to make a final decision and the timing and scale of any attack remain unclear.",
+      "section": "news",
+      "rankScore": 0.4881,
+      "summary": "美国政府官员开会讨论相关选项，以色列军方处于高度戒备；特朗普尚未作出最终决定，打击时间和规模仍不明确。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "34df12113e0154fc",
+      "title": "难民署：2026年全球至少4400人在海上迁移中死亡或失踪",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143428",
+      "source": "un-news-zh",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "excerpt": "联合国难民署周三发布数据显示，2026年全球六条主要海上迁移航线上至少有4400名难民和移民死亡或失踪，平均每周近90人。尽管经海路抵达的人数有所减少，但部分航线的死亡和失踪人数仍在上升。难民署指出，实际伤亡人数可能更高。",
+      "section": "news",
+      "rankScore": 0.404536,
+      "summary": "联合国难民署称，2026年六条主要海上迁移航线上至少4400名难民和移民死亡或失踪，平均每周近90人，实际数字可能更高。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "c67394b8080a0ee6",
+      "title": "两部门督导车企规范账期 助力供应商及时回款",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757777.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-31T02:48:50.000Z",
+      "excerpt": "针对汽车企业存在的账期过长、变相拖欠供应商账款等问题，最近，工业和信息化部、市场监管总局联合开展了汽车行业优化账期督导调研行动，督促解决拖欠账款问题，破解企业回款难题。",
+      "section": "cn-news",
+      "rankScore": 0.766021,
+      "summary": "工业和信息化部、市场监管总局联合开展汽车行业优化账期督导调研，督促车企解决账期过长、变相拖欠供应商账款问题。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "f30ebfcb40319ae0",
+      "title": "质疑药酒虚假宣传的医生病逝，中国民间掀起悼念潮",
+      "url": "https://www.cna.com.tw/news/acn/202612310030.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-31T01:38:32.000Z",
+      "excerpt": "（中央社記者張謙香港31日電）多年前撰文質疑某藥酒虛假宣傳的中國醫生譚秦東曾遭跨省拘捕，據報導，譚秦東日前病逝後，民間掀起悼念潮，要求還其公道。",
+      "section": "cn-news",
+      "rankScore": 0.541484,
+      "summary": "曾撰文质疑某药酒虚假宣传、遭跨省拘捕的医生谭秦东日前病逝，民间掀起悼念潮，要求还其公道。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    }
+  ],
+  "digest": {
+    "text": "特朗普正权衡对伊朗发动新一轮大规模打击，以色列高度戒备，中东局势是否升级值得紧盯后续动向。美国司法部正调查一名中国籍律师被指向驻华外交官发展关系的说法，这类案件一旦落地会再添中美摩擦点。国内两条更贴近当下：两部门督导车企缩短账期、利好供应商回款，质疑药酒宣传的医生病逝引发民间悼念，分别关乎市场规则与公共表达。",
+    "meta": {
+      "by": "llm",
+      "model": "deepseek-v4-flash",
+      "promptVersion": "1",
+      "inputKind": "summaries"
+    }
+  },
+  "warnings": [
+    "source \"gn-nation-zh\" failed: Error: HTTP 429",
+    "source \"gn-business-zh\" failed: Error: HTTP 429",
+    "source \"gn-govcn\" failed: Error: HTTP 429",
+    "source \"gn-food\" failed: Error: HTTP 429",
+    "source \"gn-edu\" failed: Error: HTTP 429"
+  ]
+}
