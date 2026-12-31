@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-31",
+  "slot": "evening",
+  "scheduleId": "evening",
+  "generatedAt": "2026-12-31T19:46:11.967Z",
+  "configHash": "e46c1aa41f44",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 14,
+  "itemCount": 6,
+  "items": [
+    {
+      "id": "e5061cbaee595e09",
+      "title": "PayPal 借协调式多智能体工作流在一周内重建 Chargehound",
+      "url": "https://www.infoq.com/news/2026/12/paypal-multi-agent-workflow/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+      "source": "infoq-arch",
+      "publishedAt": "2026-12-31T17:00:00.000Z",
+      "author": "Sergio De Simone",
+      "excerpt": "PayPal used a coordinated multi-agent workflow to rebuild the front end of its chargeback dispute product, cutting an estimated 18-month rewrite down to a working staging version in just one week and shipping to production in three months. By Sergio De Simone",
+      "section": "tech",
+      "rankScore": 0.667422,
+      "summary": "PayPal 使用协调的多智能体工作流，重建了其拒付争议产品 Chargehound 的前端：原本预计需要 18 个月的改写，被压缩到仅用一周就做出可用的预发布版本，并在三个月内投入生产。",
+      "takeaways": [
+        "PayPal 以多智能体协作重建 Chargehound 前端",
+        "原估 18 个月的改写压缩到一周做出预发布版本",
+        "三个月内上线生产，展示多智能体工程实践效果"
+      ],
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "7d6939aab9c33635",
+      "title": "Ruby 4.1 变更一览",
+      "url": "https://rubyreferences.github.io/rubychanges/4.1.html",
+      "source": "lobsters",
+      "publishedAt": "2026-12-31T18:26:15.000Z",
+      "author": "rubyreferences.github.io via squadette",
+      "section": "tech",
+      "rankScore": 0.645381,
+      "summary": "Ruby 4.1.0 于 2026 年 12 月 25 日发布。该变更日志聚焦 Ruby 语言及其库的改动，并重点介绍方法定义参数列表中的尾随逗号、&nil 等内容。",
+      "takeaways": [
+        "Ruby 4.1.0 已于 2026 年 12 月 25 日发布",
+        "方法参数列表末尾可加逗号，便于扩展多行签名",
+        "变更日志聚焦 Ruby 语言及其库的改动"
+      ],
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "fulltext"
+      }
+    },
+    {
+      "id": "ba58f984fce61083",
+      "title": "阿里发布排名第三的图像模型与排名第一的 TTS 模型：Qwen Image 3.5 与 Qwen Audio 4，但不再开源",
+      "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-31T06:33:49.000Z",
+      "author": "swyx .ai",
+      "excerpt": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
+      "section": "ai",
+      "rankScore": 0.354942,
+      "summary": "阿里推出 Qwen Image 3.5 与 Qwen Audio 4 两款模型，分别被列为全球第三的图像模型与第一的语音合成模型；报道指出这两款模型不再开源。正文仅给出 2026 年 12 月 30 日这一时间标记。",
+      "takeaways": [
+        "Qwen Image 3.5 被列为全球第三的图像模型",
+        "Qwen Audio 4 被列为排名第一的 TTS 模型",
+        "两款新模型不再开源发布"
+      ],
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "39b577891a929a87",
+      "title": "微软向 10 亿用户推送用 Claude 一周内以 vibe coding 做出的 Win11 内置应用",
+      "url": "https://www.infoq.cn/article/woy6ADjyrJWsIpXw2T9X?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-31T19:18:43.000Z",
+      "author": "Tina",
+      "section": "cn-tech",
+      "rankScore": 0.686913,
+      "summary": "微软用 AI Agent 重写 Windows 11 照片应用的图库并全量推送至超 10 亿用户，但更新后部分用户反映照片应用消失，引发海外社区吐槽。",
+      "takeaways": [
+        "新版图库前端主要由 AI Agent 编写，核心文件名为 VibePhotos",
+        "11 月 16 日完成全量推送，成为 Win11 照片应用默认图库",
+        "更新后部分用户照片应用消失，只能靠命令行重装"
+      ],
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "fulltext"
+      }
+    },
+    {
+      "id": "fdaedee153048c90",
+      "title": "ZeroTier 披露与疑似零日漏洞相关的入侵事件，敦促用户重建网络",
+      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-31T15:17:26.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform.",
+      "section": "security",
+      "rankScore": 0.572016,
+      "summary": "ZeroTier 披露其系统遭未授权访问，攻击者利用了 Legacy Central 平台中一个疑似零日漏洞，公司敦促用户重建网络。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "155823fe7cb8451b",
+      "title": "GitHub 紧急修复可能危及 CI/CD 工作流的漏洞，Actions 服务暂时受影响",
+      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-31T11:54:01.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows.",
+      "section": "security",
+      "rankScore": 0.475151,
+      "summary": "GitHub 周三披露已立即处理一个潜在安全问题，该问题可能让威胁行为者入侵部分 Actions 工作流，并一度影响 Actions 服务。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    }
+  ],
+  "warnings": [
+    "llm digest: no 导读 this issue — LlmError: endpoint returned no message content (finish_reason=length; reasoning_content present but no final content)"
+  ]
+}
