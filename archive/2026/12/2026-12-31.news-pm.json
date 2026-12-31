@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-31",
+  "slot": "news-pm",
+  "scheduleId": "news-pm",
+  "generatedAt": "2026-12-31T18:37:15.529Z",
+  "configHash": "e46c1aa41f44",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 13,
+  "itemCount": 5,
+  "items": [
+    {
+      "id": "9fea2ad18deff048",
+      "title": "习近平新年贺词吁台湾同胞参与「两岸和平发展」，学者称对台论述转趋「怀柔」",
+      "url": "https://www.bbc.com/zhongwen/articles/c63rr81q0qqqo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-31T15:58:46.000Z",
+      "excerpt": "中國國家主席習近平於12月31日發表2027年新年賀詞，談過去一年中國在國際外交上的「積極作用」；對台論述不再稱「統一大勢不可阻擋」，而是希望台灣同胞一同參與「和平發展大業」。",
+      "section": "news",
+      "rankScore": 0.742466,
+      "summary": "习近平发表2027年新年贺词，谈中国外交的「积极作用」；对台表述不再提「统一大势不可阻挡」，改为希望台湾同胞参与「和平发展大业」，学者认为论述转向怀柔。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "b02dfaf1b49d3ebe",
+      "title": "克什米尔一村庄遭雪崩掩埋，至少31人死亡、数十人失踪",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-31T17:53:40.000Z",
+      "excerpt": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+      "section": "news",
+      "rankScore": 0.609881,
+      "summary": "克什米尔一处偏远山谷遭遇大规模雪崩，村庄被掩埋，至少31人死亡、数十人失踪，搜救工作仍在进行。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "2b3d3d889bfd0611",
+      "title": "纽约医院达成高额交易，向海外患者提供美国器官",
+      "url": "https://www.nytimes.com/2026/12/31/us/organ-transplants-tourism-foreign.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-31T18:09:44.000Z",
+      "author": "Brian M. Rosenthal",
+      "excerpt": "Montefiore Medical Center agreed to provide transplants to people from Abu Dhabi and negotiated other deals with Middle Eastern nations, a congressional report found.",
+      "section": "news",
+      "rankScore": 0.480119,
+      "summary": "国会报告发现，蒙特菲奥里医疗中心同意为阿布扎比患者提供器官移植，并与中东多国洽谈其他类似交易。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "e8c62b4358d93307",
+      "title": "国产商用飞机C909和C919累计载客超过5000万人次",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758273.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-31T15:21:27.000Z",
+      "excerpt": "2026年，我国国产商用飞机迎来多个重要里程碑。大飞机C919累计承运旅客突破千万人次，首次执飞国际商业航线。支线客机C909迎来商业运营十周年，已成为我国支线航空运输市场的主力机型。国产商用飞机C909和C919累计载客已超5000万人次，正在走进越来越多普通人的出行清单。",
+      "section": "cn-news",
+      "rankScore": 0.539627,
+      "summary": "C919累计承运旅客突破千万人次，并首次执飞国际商业航线；C909迎来商业运营十周年，两款国产商用飞机累计载客超过5000万人次。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "ec105437333f2f39",
+      "title": "阿尔茨海默病与精神分裂症共享遗传风险的单细胞分辨率解析：ADAM10调控位点",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DNEtGd2VCTW40RlV4bFhLZ3RDcDgtcm5oZ1B3SmQzeTBDckRQcE1WWkxGQ0hPSWl0bk5IM1p4aThOM3BOaXRVc19HVGhfNElob2pmelRYemZYQ1ZWOUxSUkttbDBLTGlnOWE0SFl3?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-31T17:48:45.000Z",
+      "excerpt": "阿尔茨海默病与精神分裂症共享遗传风险的单细胞分辨率解析：ADAM10调控位点 生物通",
+      "section": "cn-life",
+      "rankScore": 0.472587,
+      "summary": "研究以单细胞分辨率解析阿尔茨海默病与精神分裂症共享的遗传风险，并聚焦ADAM10调控位点。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    }
+  ],
+  "digest": {
+    "text": "习近平新年贺词对台表述不再提「统一大势不可阻挡」，改为邀台湾同胞参与和平发展，学者读出转趋怀柔的信号，值得留意对台语汇的连带变化。克什米尔雪崩掩埋村庄至少31人死亡，纽约医院被曝为海外患者安排器官移植，分别牵动灾害救援与医疗伦理监管争议。国产C919与C909累计载客破5000万人次，单细胞层面揭示阿尔茨海默病与精神分裂症共享遗传风险，是更具长期价值的进展。",
+    "meta": {
+      "by": "llm",
+      "model": "deepseek-v4-flash",
+      "promptVersion": "1",
+      "inputKind": "summaries"
+    }
+  },
+  "warnings": []
+}
