@@ -1,0 +1,75 @@
+{
+  "date": "2027-01-01",
+  "slot": "news-am",
+  "scheduleId": "news-am",
+  "generatedAt": "2027-01-01T03:11:16.830Z",
+  "configHash": "e46c1aa41f44",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 3,
+  "items": [
+    {
+      "id": "cdd703981e969c76",
+      "title": "龙卷风袭击洛杉矶，强风暴打乱加州新年庆祝活动",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2027-01-01T02:52:11.000Z",
+      "excerpt": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "section": "news",
+      "rankScore": 0.625226,
+      "summary": "一场强风暴袭击南加州，龙卷风登陆洛杉矶并打乱新年庆祝活动，当地预计还将出现暴雨、大风和洪水。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "5e353d6ef464a968",
+      "title": "中国为何担忧AI对加密的威胁",
+      "url": "https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2027-01-01T01:00:17.000Z",
+      "excerpt": "Alarm bells in Beijing follow unexpected strength in cryptographic research shown by MiniMax’s latest model",
+      "section": "news",
+      "rankScore": 0.464528,
+      "summary": "MiniMax最新模型在密码学研究上展现出意外实力，引发北京警觉，担忧AI对加密体系构成威胁。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "64923833095a3e57",
+      "title": "法院裁定恒大地产集团破产",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNDJsc05sSE1uRUdhYmpuVDM0RzdfZ3VxS3BqZHVtTmVTMnBzMGdtNXZkVjBzSDFXaHpUeEFCQTRnLVFIb0M0S0dOSThIQTVrQVpUVmg1UG53Q3BvelI2elRQU0lOTUpfbloxYTdIT2dDR1h5ei1peHZpV0ZuZWI2NDY4Z2ttUmd1X3FmekozUU15NzViS2x4a25pOS0xTVBwemhNWWxsYVZLejF3ZVE?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2027-01-01T01:40:48.000Z",
+      "excerpt": "法院裁定：恒大地产集团破产 北京日报",
+      "section": "cn-news",
+      "rankScore": 0.472407,
+      "summary": "法院裁定恒大地产集团破产，北京日报报道了这一消息。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    }
+  ],
+  "digest": {
+    "text": "南加州遭遇龙卷风与强风暴，预计还有暴雨和大风洪水，影响新年庆祝活动，值得关注极端天气下的出行与安全风险。法院裁定恒大地产破产，为地产债务危机画下一个关键节点，值得追踪后续影响。MiniMax 新模型在密码学研究上表现突出，引起中国对 AI 威胁加密体系的警觉，这类技术能力的外溢值得持续关注。",
+    "meta": {
+      "by": "llm",
+      "model": "deepseek-v4-flash",
+      "promptVersion": "1",
+      "inputKind": "summaries"
+    }
+  },
+  "warnings": [
+    "source \"nyt-cn\" failed: AbortError: This operation was aborted"
+  ]
+}
