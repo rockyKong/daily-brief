@@ -1,0 +1,112 @@
+{
+  "date": "2027-01-01",
+  "slot": "news-pm",
+  "scheduleId": "news-pm",
+  "generatedAt": "2027-01-01T18:49:10.889Z",
+  "configHash": "e46c1aa41f44",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 13,
+  "itemCount": 5,
+  "items": [
+    {
+      "id": "65055ea3289f38cb",
+      "title": "辞旧迎新之际，中国、美国与台湾三方互动寻找可能的平衡点",
+      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20270101-%E8%BE%9E%E6%97%A7%E8%BF%8E%E6%96%B0%E4%B9%8B%E9%99%85%EF%BC%8C%E4%B8%AD%E7%BE%8E%E5%8F%B0%E4%B8%89%E6%96%B9%E4%BA%92%E5%8A%A8%E5%AF%BB%E6%89%BE%E5%8F%AF%E8%83%BD%E7%9A%84%E5%B9%B3%E8%A1%A1%E7%82%B9",
+      "source": "rfi-zh",
+      "publishedAt": "2027-01-01T14:59:40.000Z",
+      "author": "瑞迪",
+      "excerpt": "世界告别2026年，迈进2027年之际，台海议题在节日庆典中重回中美台三方互动的中心。台海两岸领导人的新年贺词都不同程度谈及两岸关系，而美国总统特朗普近期将台湾与中国混为一谈的表述引发对美国对台政策出现调整的疑虑之际，白宫网站12月30日宣布，总统特朗普签署了被称作“豪猪法案”的文件，美国对台军售审批程序将因此而加快。中国国防部31日在例行记者会上特别就此做出回应，强调任何阻挠统一的图谋都不会得逞。",
+      "section": "news",
+      "rankScore": 0.5823,
+      "summary": "新年之际台海议题重回中国、美国与台湾三方互动中心，特朗普签署加快对台军售审批的“豪猪法案”，中国国防部称任何阻挠统一的图谋都不会得逞。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "d54b4a932f4eba47",
+      "title": "黎巴嫩称24名安全人员在真主党抗议中受伤",
+      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
+      "source": "nyt-world",
+      "publishedAt": "2027-01-01T18:40:55.000Z",
+      "author": "Abdi Latif Dahir",
+      "excerpt": "The Lebanese Army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.",
+      "section": "news",
+      "rankScore": 0.556609,
+      "summary": "黎巴嫩军方表示，在政府与伊朗支持的真主党民兵长达一个月的对峙升级之际，军人和警察遭到袭击，造成24名安全人员受伤。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "b8a705b212434082",
+      "title": "深雪阻碍克什米尔地区雪崩灾区的救援工作",
+      "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+      "source": "guardian-world",
+      "publishedAt": "2027-01-01T18:28:40.000Z",
+      "author": "Reuters",
+      "excerpt": "At least 72 people killed by avalanches including one that ​buried Gund Gul Sheikh village, with at least 10 missing Deep snow and freezing temperatures are hampering rescue efforts in ⁠a remote avalanche-hit village in Indian-administered Kashmir, officials said as the number of casualties…",
+      "section": "news",
+      "rankScore": 0.551584,
+      "summary": "印控克什米尔偏远村庄遭雪崩袭击，至少72人死亡、10人失踪，深雪和严寒阻碍搜救。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "9c27a3c28afb0a56",
+      "title": "“百万元”CAR-T抗癌药首张医保处方在上海开出",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IRlY1NXBKNHdLdlBxcXdQR2o1WjdBT2JLVWNaZXFKamF3RW0ydkswengyeno1bllBWXBZZ3liV3BtSEMydGZ1UU5mNU1aNF9ncWQzS0xpYmlQSXB4elQtQw?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2027-01-01T14:01:58.000Z",
+      "excerpt": "“百万元”CAR-T抗癌药首张医保处方在上海开出 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.497439,
+      "summary": "曾定价百万元的CAR-T抗癌药纳入医保后，首张医保处方在上海开出，意味着相关治疗费用负担有望明显降低。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "851cfcf4f343eb58",
+      "title": "百万元抗癌药正式开启医保报销，临床医生：咨询变多，但医患对 CAR-T 还需更多学习了解",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6cDBpY0pDVGRhWDloYmE2Vk9vdWhtbHFpTEhLbGxkU2ZOT3k3TW5XRXJaalBhVk55c3d0bkxwR0p1aWRfY0FOQnJpek16cVhBTVJCRTFYWmtIV2MxR0VKX3dnV1FDQQ?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2027-01-01T16:51:13.000Z",
+      "excerpt": "百万元抗癌药正式开启医保报销 临床医生：咨询变多，但医患对CAR-T还需更多学习了解 东方财富",
+      "section": "cn-life",
+      "rankScore": 0.575555,
+      "summary": "百万元级 CAR-T 抗癌药正式纳入医保报销；临床医生称相关咨询增多，但医患双方对 CAR-T 仍需更多了解。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    }
+  ],
+  "digest": {
+    "text": "新年之际台海议题重回中美与台湾互动中心，特朗普签署加快对台军售审批的法案，中国国防部称阻挠统一的图谋不会得逞，后续走向值得关注。黎巴嫩安全部队与真主党对峙中24人受伤、克什米尔雪崩已致72人遇难，两处人道局势都因天气与政治僵持而更趋紧张。百万元级CAR-T抗癌药在上海开出首张医保处方，费用负担有望明显下降，但医生提醒医患双方对这项疗法仍需更多了解。",
+    "meta": {
+      "by": "llm",
+      "model": "deepseek-v4-flash",
+      "promptVersion": "1",
+      "inputKind": "summaries"
+    }
+  },
+  "warnings": [
+    "source \"nyt-cn\" failed: AbortError: This operation was aborted"
+  ]
+}
