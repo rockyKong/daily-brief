@@ -1,0 +1,71 @@
+{
+  "date": "2027-01-02",
+  "slot": "morning",
+  "scheduleId": "morning",
+  "generatedAt": "2027-01-02T02:37:25.724Z",
+  "configHash": "e46c1aa41f44",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 2,
+  "items": [
+    {
+      "id": "e004b87e81828e97",
+      "title": "Plaud 称黑客可能已访问用户的私人录音和对话",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "verge",
+      "publishedAt": "2027-01-01T21:08:31.000Z",
+      "author": "Sean Hollister",
+      "excerpt": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data.",
+      "section": "tech",
+      "rankScore": 0.426045,
+      "summary": "Plaud 宣布发生数据泄露，黑客可能已访问其 AI 录音设备用户的私人录音、转录文本和/或 AI 摘要。",
+      "takeaways": [
+        "Plaud 确认发生数据泄露",
+        "黑客可能获取完整录音与转录",
+        "也可能访问 AI 生成的摘要"
+      ],
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "531b6d6da3fe38c5",
+      "title": "Strands Evals 推出治理框架自动优化：提升智能体成功率并减少 token 消耗",
+      "url": "https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2027-01-01T11:00:00.000Z",
+      "author": "Anthony Alford",
+      "section": "cn-tech",
+      "rankScore": 0.439603,
+      "summary": "AWS 为 Strands Evals 推出治理框架优化功能，可自动调优提示与参数，在多项基准中提高智能体通过率并降低 token 消耗。",
+      "takeaways": [
+        "支持在 token 预算约束下最大化任务通过率",
+        "telecom 基准通过率 60%→99%，token 降 16%",
+        "优化器按训练、验证、测试集评估，防止过拟合"
+      ],
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "fulltext"
+      }
+    }
+  ],
+  "digest": {
+    "text": "Plaud 承认黑客可能已读取用户的私人录音、转录文本和 AI 摘要；如果你把会议或日常对话交给它处理，就应立即检查账户与数据留存。AWS 给 Strands Evals 加上治理框架，可自动调优提示与参数；在多项基准中，智能体通过率提高、token 消耗下降，值得做智能体的团队拿来对照自己的成本曲线。这两件事共同提醒：AI 越深入私密数据与自动化流程，安全边界和调用效率都需重新核算。",
+    "meta": {
+      "by": "llm",
+      "model": "deepseek-v4-flash",
+      "promptVersion": "1",
+      "inputKind": "summaries"
+    }
+  },
+  "warnings": [
+    "source \"hacker-news-sec\" failed: TypeError: fetch failed",
+    "extract: 1 item(s) fell back to the source excerpt — ExtractError: HTTP 403",
+    "extract: 1 item(s) fell back to the source excerpt — ExtractError: extracted only 56 chars (< 200)"
+  ]
+}
