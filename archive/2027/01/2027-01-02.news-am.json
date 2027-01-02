@@ -1,0 +1,178 @@
+{
+  "date": "2027-01-02",
+  "slot": "news-am",
+  "scheduleId": "news-am",
+  "generatedAt": "2027-01-02T02:54:44.258Z",
+  "configHash": "e46c1aa41f44",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 9,
+  "items": [
+    {
+      "id": "171903e3c0f9fe14",
+      "title": "中国电动飞机取得突破，震动全球航空业",
+      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20270101-%E4%B8%AD%E5%9B%BD%E7%94%B5%E5%8A%A8%E9%A3%9E%E6%9C%BA%E5%8F%96%E5%BE%97%E7%9A%84%E7%AA%81%E7%A0%B4%EF%BC%8C%E9%9C%87%E5%8A%A8%E4%BA%86%E5%85%A8%E7%90%83%E8%88%AA%E7%A9%BA%E4%B8%9A",
+      "source": "rfi-zh",
+      "publishedAt": "2027-01-01T23:01:05.000Z",
+      "author": "阿曼亭",
+      "excerpt": "法国世界报指出，11月14日，中国商飞（Comac）研发的CE-25A纯电动客机首次完成载人飞行。中国电动飞机取得的突破震动了全球航空业，但中国电动飞机的商业前景仍然有限。",
+      "section": "news",
+      "rankScore": 0.635096,
+      "summary": "《法国世界报》报道，11月14日中国商飞CE-25A纯电动客机完成首次载人飞行，震动全球航空业，但其商业前景仍然有限。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "b87134710cbc2700",
+      "title": "唐宁街称伯纳姆在与特朗普通话时主张以替代方案取代对伊朗的打击",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2027-01-01T23:42:46.000Z",
+      "excerpt": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+      "section": "news",
+      "rankScore": 0.582007,
+      "summary": "唐宁街表示，伯纳姆在与特朗普通话中呼吁寻求替代方案以取代对伊朗的打击；BBC获悉英军基地未参与美方周五晚间空袭。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "33423ec06c17053f",
+      "title": "中东危机直播：伊朗最高领袖穆杰塔巴·哈梅内伊据报成为目标；特朗普称美国正进行大规模打击",
+      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+      "source": "guardian-world",
+      "publishedAt": "2027-01-02T02:43:04.000Z",
+      "author": "Jonathan Yerushalmy (now); Joanna Walters and Ryan Fonseca (earlier)",
+      "excerpt": "US president claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social media saying he…",
+      "section": "news",
+      "rankScore": 0.557406,
+      "summary": "特朗普称伊朗近月行为愈发大胆，美国和以色列对伊朗发动空袭；参议院多数党领袖舒默在社交媒体发声。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "a0c0a6cd43adc6a3",
+      "title": "法国遭遇“前所未有”的风暴埃里克，55万户断电",
+      "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2027-01-02T02:06:00.000Z",
+      "excerpt": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country.",
+      "section": "news",
+      "rankScore": 0.549169,
+      "summary": "强风、暴雨和降雪袭击法国，造成3人受伤，其中2人伤势严重，并导致55万户断电。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "f3ff632c49aa6fda",
+      "title": "《全球概览》创办者斯图尔特·布兰德去世",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "source": "nyt-home",
+      "publishedAt": "2027-01-02T02:39:28.000Z",
+      "author": "Robert D. McFadden",
+      "excerpt": "A counterculture guru whose compendium for hippies won a National Book Award, he became an early champion of personal computers and the internet. He was 88.",
+      "section": "news",
+      "rankScore": 0.487031,
+      "summary": "反主流文化代表人物斯图尔特·布兰德去世，享年88岁；他创办的《全球概览》曾获美国国家图书奖，他也较早提倡个人电脑与互联网。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "0b06f05159edd973",
+      "title": "美国情报高官概述古巴无人机项目，特朗普面临压力需为打击行动辩护",
+      "url": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2027-01-01T21:57:45.000Z",
+      "excerpt": "Heads of US intelligence agencies say Havana’s accelerated drone development is partly defensive and lacks advanced components",
+      "section": "news",
+      "rankScore": 0.432252,
+      "summary": "美国情报机构负责人称，古巴加速无人机研发部分出于防御目的，且缺乏先进部件。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "32f2742c9f8a36e0",
+      "title": "新华图讯｜伊斯兰革命领袖高级顾问赛义德·贾利利在美以袭击中死亡",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnODJ1SHdNeXAtN2lYaTlUVTRfY1EyTXdqLUdYZU05c2NoMEY2cjRKSG02a29Zb0ptYjA1Y2JhNGlwdVJuMjBOdDdqYmk0QTI4dWRrVE5PMXBNSVFuUGtxVHNMandseXduVmNyRlhfelFobERGa2RIbjFfTVVFaGM?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2027-01-02T02:41:03.000Z",
+      "excerpt": "新华图讯丨伊斯兰革命领袖高级顾问赛义德·贾利利在美以袭击中死亡 新华网 伊媒：伊朗前首席核谈判代表在美以袭击中身亡 凤凰网 赛义德·贾利利，在美以空袭中身亡 观察者网 伊朗前最高安全官员遇袭身亡 新浪网 美国对伊朗发动新一轮军事打击 | 持续关注 搜狐网",
+      "section": "news",
+      "rankScore": 0.417719,
+      "summary": "伊朗媒体报道，伊斯兰革命领袖高级顾问、前首席核谈判代表赛义德·贾利利在美以袭击中身亡。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "ca47015c577e9844",
+      "title": "以媒：美以领导人在海湖庄园会晤期间商定打击伊朗",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1haFBJckNLTzlmeFNTelNta3JiMjdkTEtFdVA5dUF1YWtLQU5pdlR1cldncm1PeGZTV1pCcHF1RFlNSlFoXzdMOHlnWVQyUVpRS3pNZjM0VGQ?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2027-01-02T02:31:30.000Z",
+      "excerpt": "以媒：美以领导人在海湖庄园会晤期间商定打击伊朗 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.624191,
+      "summary": "据以色列媒体报道，美以两国领导人在海湖庄园会晤期间就打击伊朗达成一致。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    },
+    {
+      "id": "18080a3ee8d09c7b",
+      "title": "纽约逾148万师生个人信息泄露，教育科技公司被罚120万美元",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FcDVYY3E4VUNYS2xUSEVKa1dobDdiMjdVelh2bGx1NjlUZ0hxTjVueHdOSUoyVWJxVDFwelB4NlpjWGwyUHE3VkhZdlRtVnJRUjY5N1lIZThMNnh3MHJF0gFkQVVfeXFMTjJONDh6d1UxSkZfNWhMTEIxdlRIT2hFd2hDaTJGRXloMTVoaVdoSE40ZkNVekhrbnNDZDhyRWl6S1dhVHlDbG5MMlVuc1dmTzA4bXpHRkRYVW1EMmpEQ1Nuak5nMg?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2027-01-02T02:33:00.000Z",
+      "excerpt": "紐約逾148萬師生個資外洩 教育科技公司被罰120萬美元 大紀元",
+      "section": "cn-life",
+      "rankScore": 0.416377,
+      "summary": "纽约逾148万名师生个人信息遭泄露，一家教育科技公司因此被罚款120万美元。",
+      "summaryMeta": {
+        "by": "llm",
+        "model": "deepseek-v4-flash",
+        "promptVersion": "4-zh-quality",
+        "inputKind": "excerpt"
+      }
+    }
+  ],
+  "digest": {
+    "text": "中国商飞CE-25A纯电动客机完成首次载人飞行，震动全球航空业，值得关注的是这项技术突破与仍然有限的商业前景之间的落差。美以对伊朗发动空袭并称打击规模巨大，伊朗高层人物据报身亡，中东局势正处在关键节点。此外，法国风暴致55万户断电、纽约逾148万师生信息泄露被罚，提醒我们极端天气与数据安全的风险都已近在眼前。",
+    "meta": {
+      "by": "llm",
+      "model": "deepseek-v4-flash",
+      "promptVersion": "1",
+      "inputKind": "summaries"
+    }
+  },
+  "warnings": []
+}
